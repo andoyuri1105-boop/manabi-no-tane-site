@@ -21,7 +21,7 @@ python3 -m http.server 8000
 - `assets/pdfs/`: 印刷用PDF（実在する無料教材のみ）
 - `assets/previews/`: PDF各ページから生成したプレビューPNG
 
-教材を追加するときは `app.js` の `materials` 配列に1件追加し、PDFとプレビュー画像の実ファイルを `assets/` に置きます。数字の数え方教材は `python3 scripts/build-count-worksheets.py` でPDFと各ページのPNGを生成します。数字のまとまり教材は `python3 scripts/build-number-bundles.py`、数字の並び順教材は `python3 scripts/build-number-order-worksheet.py` でPDFを生成します。PDFを公開しない有料教材は `pdf: null` のままにします。`BRAND` オブジェクトでサイト名、キャッチコピー、ブランドカラーをまとめています。
+教材を追加するときは `app.js` の `materials` 配列に1件追加し、PDFとプレビュー画像の実ファイルを `assets/` に置きます。数字の数え方教材は `python3 scripts/build-count-worksheets.py` でPDFと各ページのPNGを生成します。「はじめの音でことばさがし」は `python3 scripts/build-first-sound-worksheet.py` でPDFと全ページのPNGを生成します。図版の出典とライセンスは `assets/ILLUSTRATION-SOURCES.md` に記録します。数字のまとまり教材は `python3 scripts/build-number-bundles.py`、数字の並び順教材は `python3 scripts/build-number-order-worksheet.py` でPDFを生成します。PDFを公開しない有料教材は `pdf: null` のままにします。`BRAND` オブジェクトでサイト名、キャッチコピー、ブランドカラーをまとめています。
 
 ## 現在の状態
 
