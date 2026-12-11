@@ -3,6 +3,7 @@ import math
 
 import fitz
 from reportlab.lib.pagesizes import A4
+from reportlab.lib.utils import ImageReader
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.cidfonts import UnicodeCIDFont
 from reportlab.pdfgen import canvas
@@ -15,6 +16,8 @@ FONT = "HeiseiKakuGo-W5"
 INK, MUTED, LINE = "#273a33", "#52645c", "#829088"
 GREEN, PALE, FAINT = "#2f7866", "#f1f5f2", "#d8dfda"
 pdfmetrics.registerFont(UnicodeCIDFont(FONT))
+ART_DIR = ROOT / "assets/illustrations"
+ART = {kind: ART_DIR / f"{kind}.png" for kind in ("dog", "cow", "horse", "chair")}
 
 # Each item is (Japanese label, simple black-line pictogram). Answers are
 # determined only by the first kana in the printed label, never by inference.
@@ -73,6 +76,14 @@ def stroke(c, width=1.7):
 def icon(c, kind, x, y, scale=1):
     """Original compact line pictograms, drawn directly as vector paths."""
     c.saveState(); c.translate(x, y); c.scale(scale, scale); stroke(c)
+    if kind in ART:
+        image = ImageReader(str(ART[kind])); iw, ih = image.getSize()
+        box_w, box_h = 56, 47
+        factor = min(box_w / iw, box_h / ih)
+        w, h = iw * factor, ih * factor
+        c.drawImage(image, -w / 2, -h / 2, w, h, mask="auto")
+        c.restoreState()
+        return
     if kind in ("flower",):
         for a in range(0, 360, 72):
             c.saveState(); c.rotate(a); c.ellipse(-5, 5, 5, 17, stroke=1, fill=0); c.restoreState()

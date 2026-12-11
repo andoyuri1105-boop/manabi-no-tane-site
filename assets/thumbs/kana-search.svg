@@ -13,10 +13,8 @@
     <ellipse cx="255" cy="194" rx="54" ry="31"/>
     <rect x="82" y="166" width="36" height="33" rx="6" fill="none" stroke="#2f7866" stroke-width="2"/>
   </g>
-  <g fill="none" stroke="#273a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M91 188c2-14 25-17 29-4 4 12-12 20-22 12-5-4-5-10-3-14m22 8 10 7m-24-12 2 1"/>
-    <path d="M237 183c6-10 28-10 36 0l-4 13h-28zm6 13v5m20-5v5m-22-17h22"/>
-  </g>
-  <text x="105" y="229" text-anchor="middle" fill="#273a33" font-family="sans-serif" font-size="17">あひる</text>
+  <image href="../illustrations/chair.png" x="77" y="164" width="56" height="39" preserveAspectRatio="xMidYMid meet"/>
+  <image href="../illustrations/dog.png" x="224" y="164" width="62" height="39" preserveAspectRatio="xMidYMid meet"/>
+  <text x="105" y="229" text-anchor="middle" fill="#273a33" font-family="sans-serif" font-size="17">いす</text>
   <text x="255" y="229" text-anchor="middle" fill="#273a33" font-family="sans-serif" font-size="17">いぬ</text>
 </svg>
