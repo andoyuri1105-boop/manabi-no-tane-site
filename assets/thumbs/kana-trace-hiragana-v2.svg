@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 400" role="img" aria-labelledby="title desc">
+<title id="title">ひらがなを なぞろうのサムネイル</title><desc id="desc">あ行の見本となぞり書きがあるA4縦プリント</desc>
+<defs><clipPath id="frame"><rect x="0" y="0" width="620" height="400"/></clipPath></defs>
+<g clip-path="url(#frame)"><rect width="620" height="400" fill="#edf5ef"/>
+<rect x="190" y="14" width="240" height="372" rx="9" fill="#fff" stroke="#789889" stroke-width="3"/>
+<line x1="208" y1="42" x2="412" y2="42" stroke="#c8d8ce" stroke-width="2"/>
+<text x="310" y="70" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="700" fill="#42594f">ひらがなを なぞろう</text>
+<text x="310" y="96" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#2f7866">あ行</text>
+<text x="310" y="126" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#586d62">みほんをみよう</text>
+<rect x="211" y="138" width="198" height="56" fill="#fff" stroke="#7b8981" stroke-dasharray="2 3"/>
+<text x="310" y="176" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#2f7866">あ　い　う　え　お</text>
+<text x="310" y="220" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#bd644c">うすいもじをなぞろう</text>
+<rect x="211" y="232" width="198" height="56" fill="#fff" stroke="#7b8981" stroke-dasharray="2 3"/>
+<text x="310" y="270" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#b9c1bc">あ　い　う　え　お</text>
+<text x="310" y="314" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#bd644c">じぶんでかこう</text>
+<rect x="211" y="326" width="198" height="42" fill="#fff" stroke="#7b8981" stroke-dasharray="2 3"/>
+<path d="M277 326v42M343 326v42M211 347h198" stroke="#a5b0aa" stroke-width="1" stroke-dasharray="2 3"/>
+</g></svg>
