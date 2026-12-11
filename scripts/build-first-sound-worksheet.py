@@ -2,6 +2,7 @@ from pathlib import Path
 import math
 import fitz
 from reportlab.lib.pagesizes import A4
+from reportlab.lib.utils import ImageReader
 from reportlab.pdfgen import canvas
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.cidfonts import UnicodeCIDFont
@@ -47,6 +48,9 @@ def ellipse(c,x,y,rx,ry=None,w=1.6):
     c.setStrokeColor(INK); c.setLineWidth(w); c.ellipse(x-rx,y-ry,x+rx,y+ry,stroke=1,fill=0)
 def circle(c,x,y,r,w=1.5): ellipse(c,x,y,r,r,w)
 def draw_icon(c,kind,cx,cy,s=42):
+    if kind=='pillow':
+        image=ImageReader(str(ROOT/'assets/illustrations/pillow-v2.png')); iw,ih=image.getSize();
+        factor=min(58/iw,48/ih); c.drawImage(image,cx-iw*factor/2,cy-ih*factor/2,iw*factor,ih*factor,mask='auto'); return
     c.saveState(); c.translate(cx,cy); c.scale(s/42,s/42)
     # Original, monochrome vector drawings authored for this worksheet.
     if kind=='rain':

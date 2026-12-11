@@ -18,3 +18,8 @@
 ## 素材選定メモ
 
 2026年12月11日に「いらすとや」の利用規定とFAQを確認しました。規定に「素材を主体としたコンテンツ・商品の再配布・販売」の制限があり、FAQでもイラスト自体またはイラストをメインとしたものの配布はできないとされているため、外部素材は採用していません。教材の線画は本サイト用に独自作図したもの、または本サイト用に画像生成して調整したものです。出典：https://www.irasutoya.com/p/terms.html ／ https://www.irasutoya.com/p/faq.html
+
+
+## 2026-12-12 audit additions
+
+The following original line art was generated for this project with OpenAI image generation and placed into the worksheets by the site author. No external assets or third-party licenses are involved: bubbles, fox, oni, pigeon, parrot, omelet, pillow-v2, cookie-v2, snowman-v2, snowplow, and picnic-scene. The picnic comparison uses one generated source image copied byte-for-byte as the base for both panels; five small added details are drawn on the B copy only and are listed in the worksheet answer key.

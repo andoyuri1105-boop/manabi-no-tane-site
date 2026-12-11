@@ -1,5 +1,6 @@
 from pathlib import Path
 from reportlab.lib.pagesizes import A4
+from reportlab.lib.utils import ImageReader
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.cidfonts import UnicodeCIDFont
 from reportlab.pdfgen import canvas
@@ -35,6 +36,11 @@ def line(c, x1, y1, x2, y2, width=1.6):
     c.line(x1, y1, x2, y2)
 
 def draw_icon(c, kind, x, y, size=27):
+    if kind == "cookie":
+        image=ImageReader(str(ROOT/"assets/illustrations/cookie-v2.png")); iw,ih=image.getSize()
+        factor=(size*1.8)/max(iw,ih)
+        c.drawImage(image,x-iw*factor/2,y-ih*factor/2,iw*factor,ih*factor,mask="auto")
+        return
     c.saveState(); c.translate(x, y); c.setStrokeColor(INK); c.setFillColor("#ffffff"); c.setLineWidth(1.7); c.setLineJoin(1); c.setLineCap(1)
     if kind == "ball":
         c.circle(0, 0, size*.78, stroke=1, fill=0)
@@ -62,7 +68,9 @@ def draw_icon(c, kind, x, y, size=27):
         p=c.beginPath(); p.moveTo(0,-size*.76); p.curveTo(size*.2,-size*.98,-size*.17,-size*1.1,size*.08,-size*1.24); c.drawPath(p)
     elif kind == "cookie":
         c.circle(0,0,size*.72,stroke=1,fill=0)
-        for dx,dy,r in [(-.33,.22,.09),(.18,.35,.09),(.38,-.2,.1),(-.23,-.32,.09),(.04,-.05,.1)]: c.circle(dx*size,dy*size,r*size,stroke=0,fill=1)
+        c.circle(0,0,size*.58,stroke=1,fill=0)
+        c.setFillColor(INK)
+        for dx,dy,r in [(-.33,.22,.10),(.18,.35,.10),(.38,-.2,.11),(-.23,-.32,.10),(.04,-.05,.11)]: c.circle(dx*size,dy*size,r*size,stroke=0,fill=1)
     elif kind == "balloon":
         p=c.beginPath(); p.moveTo(0,-size*.51); p.curveTo(-size*.14,-size*.32,-size*.66,-size*.21,-size*.66,size*.25); p.curveTo(-size*.66,size*.99,size*.66,size*.99,size*.66,size*.25); p.curveTo(size*.66,-size*.21,size*.14,-size*.32,0,-size*.51); p.close(); c.drawPath(p)
         line(c,0,-size*.51,0,-size*.66,1.3); p=c.beginPath(); p.moveTo(0,-size*.66); p.curveTo(size*.12,-size*.9,-size*.1,-size*1.05,size*.08,-size*1.18); c.drawPath(p)

@@ -17,13 +17,13 @@ INK, MUTED, LINE = "#273a33", "#52645c", "#829088"
 GREEN, PALE, FAINT = "#2f7866", "#f1f5f2", "#d8dfda"
 pdfmetrics.registerFont(UnicodeCIDFont(FONT))
 ART_DIR = ROOT / "assets/illustrations"
-ART = {kind: ART_DIR / f"{kind}.png" for kind in ("dog", "cow", "horse", "chair")}
+ART = {kind: ART_DIR / f"{filename}.png" for kind, filename in {"dog":"dog", "cow":"cow", "horse":"horse", "chair":"chair", "bubbles":"bubbles", "fox":"fox", "oni":"oni", "bird":"pigeon", "parrot":"parrot", "omelet":"omelet", "pillow":"pillow-v2"}.items()}
 
 # Each item is (Japanese label, simple black-line pictogram). Answers are
 # determined only by the first kana in the printed label, never by inference.
 PAGES = [
     ("ひらがな", ["あ"], [
-        ("あひる", "duck"), ("いぬ", "dog"), ("あわ", "balloon"), ("うちわ", "fan"),
+        ("あひる", "duck"), ("いぬ", "dog"), ("あわ", "bubbles"), ("うちわ", "fan"),
         ("えほん", "book"), ("あめ", "candy"), ("おさら", "dish"), ("かさ", "umbrella")]),
     ("ひらがな", ["い", "う"], [
         ("いす", "chair"), ("いぬ", "dog"), ("うし", "cow"), ("うま", "horse"),
@@ -56,7 +56,7 @@ PAGES = [
         ("サカナ", "fish")]),
     ("カタカナ", ["ウ", "エ", "オ"], [
         ("ウマ", "horse"), ("ウシ", "cow"), ("エホン", "book"), ("エビ", "shrimp"),
-        ("オムレツ", "egg"), ("オウム", "parrot"), ("カニ", "crab"), ("サル", "monkey"),
+        ("オムレツ", "omelet"), ("オウム", "parrot"), ("カニ", "crab"), ("サル", "monkey"),
         ("ネコ", "cat"), ("キノコ", "mushroom")]),
 ]
 
