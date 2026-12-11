@@ -4,6 +4,7 @@ from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.cidfonts import UnicodeCIDFont
 from reportlab.pdfgen import canvas
 from reportlab.lib.colors import HexColor, white
+from reportlab.lib.utils import ImageReader
 
 ROOT = Path(__file__).resolve().parents[1]
 PDF = ROOT / "assets/pdfs/number-bundles-10.pdf"
@@ -35,18 +36,16 @@ def txt(c,x,y,s,size=12,color=INK,align="left"):
     elif align=="right": c.drawRightString(x,y,s)
     else: c.drawString(x,y,s)
 
-def apple(c,cx,cy,r=7):
-    c.saveState(); c.setStrokeColor(MID); c.setFillColor(white); c.setLineWidth(1)
-    p=c.beginPath(); p.moveTo(cx,cy-r*.8); p.curveTo(cx-r*1.3,cy-r*.2,cx-r,cy+r,cx,cy+r*.65); p.curveTo(cx+r,cy+r,cx+r*1.3,cy-r*.2,cx,cy-r*.8)
-    c.drawPath(p,stroke=1,fill=1); c.line(cx,cy+r*.6,cx+2,cy+r*1.15); c.ellipse(cx+1,cy+r*.95,cx+5,cy+r*1.25,stroke=1,fill=0); c.restoreState()
-
-def draw_frame(c,x,y,filled,cell=39,apples=False):
+ART = {"apple": ROOT / "assets/illustrations/apple.png", "flower": ROOT / "assets/illustrations/spring-flower.png"}
+def draw_frame(c,x,y,filled,cell=39,art=None):
     for i in range(10):
         xx=x+(i%5)*cell; yy=y-(i//5)*cell
         c.setStrokeColor(MID); c.setLineWidth(.9); c.setFillColor(white)
         c.roundRect(xx,yy,cell-3,cell-3,3,stroke=1,fill=0)
         if i<filled:
-            if apples: apple(c,xx+(cell-3)/2,yy+(cell-3)/2,6)
+            if art:
+                image=ImageReader(str(ART[art])); iw,ih=image.getSize(); box=cell-9; f=min(box/iw,box/ih); w,h=iw*f,ih*f
+                c.drawImage(image,xx+(cell-3-w)/2,yy+(cell-3-h)/2,w,h,mask="auto")
             else:
                 c.setFillColor(HexColor("#333333")); c.circle(xx+(cell-3)/2,yy+(cell-3)/2,5.4,stroke=0,fill=1)
 
@@ -83,7 +82,7 @@ def draw_item(c,item,index,total,top,compact=False):
         txt(c,L+40,top-23,label,12,INK)
     frame_cell=23 if compact else 36
     frame_x=L+43; frame_y=top-(58 if compact else 61)
-    draw_frame(c,frame_x,frame_y,filled,frame_cell,apples=("りんご" in label or "おはな" in label))
+    draw_frame(c,frame_x,frame_y,filled,frame_cell,art=("apple" if "りんご" in label else "flower" if "おはな" in label else None))
     ans_x=R-66; ans_y=y+height/2-2
     txt(c,ans_x-12,ans_y+4,"こたえ",7.5,MID,"right")
     c.setStrokeColor(INK); c.setLineWidth(1); c.roundRect(ans_x,ans_y-13,47,34,4,stroke=1,fill=0)

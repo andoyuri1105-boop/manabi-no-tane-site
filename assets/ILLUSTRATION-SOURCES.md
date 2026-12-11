@@ -23,3 +23,18 @@
 ## 2026-12-12 audit additions
 
 The following original line art was generated for this project with OpenAI image generation and placed into the worksheets by the site author. No external assets or third-party licenses are involved: bubbles, fox, oni, pigeon, parrot, omelet, pillow-v2, cookie-v2, snowman-v2, snowplow, and picnic-scene. The picnic comparison uses one generated source image copied byte-for-byte as the base for both panels; five small added details are drawn on the B copy only and are listed in the worksheet answer key.
+
+
+## 2026-12-12 全教材の絵柄統一
+
+本更新で追加した題材線画（猫、あひる、あめ玉、本、うちわ、おさら、傘、車、まり、りんご、ふうせん、星、きのこ、とけい、靴、えんぴつ、かめ、くま、ふね、いちご、アイス、おにぎり、たこ、ひこうき、みかん、豆、ライオン、さる、えび、雪の結晶、いか、りす、タイヤ、こま、葉）は、OpenAI ImageGenで本サイト用に生成したオリジナル線画です。外部素材不使用。原画像を余白調整して `assets/illustrations/` に配置しています。
+
+| 教材 | 適用 | 生成スクリプト／素材 |
+|---|---|---|
+| はじめの音でことばさがし | p.1〜10の全絵 | `scripts/build-first-sound-worksheet.py` と `assets/illustrations/` |
+| ひらがな・カタカナさがし | p.1〜10の全絵 | `scripts/build-kana-search.py` と `assets/illustrations/` |
+| すうじを かぞえよう | p.1〜10の全絵（既存のクッキーは保持） | `scripts/build-count-worksheets.py` と `assets/illustrations/` |
+| 10のまとまり | p.1・7のりんご、p.9の花 | `scripts/build-number-bundles.py` |
+| はっぱの小道めいろ | p.1の葉の飾り | `scripts/repair-audit-worksheets.py` と `assets/illustrations/leaf.png` |
+
+既存の犬・牛・馬・椅子・泡・キツネ・オニ・ハト・オウム・オムレツ・枕・クッキー・雪だるま・除雪車・ピクニック場面・春夏ぬりえ・乗り物カードの承認済み素材は差し替えていません。第三者素材のクレジットはありません。

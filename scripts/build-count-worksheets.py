@@ -35,57 +35,14 @@ def line(c, x1, y1, x2, y2, width=1.6):
     c.setStrokeColor(INK); c.setLineWidth(width); c.setLineCap(1)
     c.line(x1, y1, x2, y2)
 
+ART = {kind: ROOT / "assets/illustrations" / f"{filename}.png" for kind,filename in {
+    "ball":"ball", "fish":"fish", "flower":"spring-flower", "car":"car", "apple":"apple", "butterfly":"butterfly", "balloon":"balloon", "cookie":"cookie-v2", "shell":"shell", "star":"star"
+}.items()}
 def draw_icon(c, kind, x, y, size=27):
-    if kind == "cookie":
-        image=ImageReader(str(ROOT/"assets/illustrations/cookie-v2.png")); iw,ih=image.getSize()
-        factor=(size*1.8)/max(iw,ih)
-        c.drawImage(image,x-iw*factor/2,y-ih*factor/2,iw*factor,ih*factor,mask="auto")
-        return
-    c.saveState(); c.translate(x, y); c.setStrokeColor(INK); c.setFillColor("#ffffff"); c.setLineWidth(1.7); c.setLineJoin(1); c.setLineCap(1)
-    if kind == "ball":
-        c.circle(0, 0, size*.78, stroke=1, fill=0)
-        c.circle(0, 0, size*.27, stroke=1, fill=0)
-        for angle in [0, 72, 144, 216, 288]:
-            c.saveState(); c.rotate(angle); p=c.beginPath(); p.moveTo(0,size*.27); p.curveTo(3,size*.48,10,size*.63,14,size*.72); c.drawPath(p); c.restoreState()
-    elif kind == "fish":
-        p=c.beginPath(); p.moveTo(-size*.7,0); p.curveTo(-size*.25,size*.62,size*.55,size*.53,size*.68,0); p.curveTo(size*.55,-size*.53,-size*.25,-size*.62,-size*.7,0); c.drawPath(p)
-        p=c.beginPath(); p.moveTo(size*.62,0); p.lineTo(size,size*.44); p.lineTo(size,-size*.44); p.close(); c.drawPath(p)
-        c.circle(size*.34,size*.12,1.8,stroke=0,fill=1); c.arc(-size*.17,-size*.23,size*.52,size*.26,260,190)
-    elif kind == "flower":
-        c.circle(0, size*.33, size*.24, stroke=1, fill=0); c.circle(size*.31,size*.1,size*.24,stroke=1,fill=0); c.circle(size*.2,-size*.26,size*.24,stroke=1,fill=0); c.circle(-size*.2,-size*.26,size*.24,stroke=1,fill=0); c.circle(-size*.31,size*.1,size*.24,stroke=1,fill=0)
-        c.circle(0,0,size*.2,stroke=1,fill=0); line(c,0,-size*.45,0,-size*1.0); p=c.beginPath(); p.moveTo(0,-size*.7); p.curveTo(size*.18,-size*.55,size*.36,-size*.72,size*.34,-size*.88); p.curveTo(size*.18,-size*.88,size*.06,-size*.82,0,-size*.7); c.drawPath(p)
-    elif kind == "car":
-        p=c.beginPath(); p.moveTo(-size*.85,-size*.22); p.lineTo(-size*.72,size*.08); p.lineTo(-size*.38,size*.08); p.lineTo(-size*.12,size*.42); p.lineTo(size*.46,size*.42); p.lineTo(size*.72,size*.08); p.lineTo(size*.84,-size*.08); p.lineTo(size*.84,-size*.35); p.lineTo(-size*.85,-size*.35); p.close(); c.drawPath(p)
-        line(c,-size*.12,size*.32,size*.34,size*.32,1.2); c.circle(-size*.48,-size*.36,size*.15,stroke=1,fill=0); c.circle(size*.48,-size*.36,size*.15,stroke=1,fill=0)
-    elif kind == "apple":
-        p=c.beginPath(); p.moveTo(0,size*.52); p.curveTo(-size*.1,size*.72,-size*.38,size*.58,-size*.58,size*.28); p.curveTo(-size*.9,-size*.2,-size*.62,-size*.85,-size*.24,-size*.81); p.curveTo(-size*.1,-size*.78,0,-size*.68,0,-size*.68); p.curveTo(size*.18,-size*.84,size*.51,-size*.84,size*.64,-size*.54); p.curveTo(size*.84,-size*.12,size*.53,size*.58,size*.22,size*.65); p.curveTo(size*.1,size*.67,size*.04,size*.58,0,size*.52); c.drawPath(p)
-        line(c,0,size*.54,size*.04,size*.88,1.5); p=c.beginPath(); p.moveTo(size*.02,size*.72); p.curveTo(size*.23,size*.98,size*.52,size*.88,size*.46,size*.68); p.curveTo(size*.26,size*.59,size*.1,size*.63,size*.02,size*.72); c.drawPath(p)
-    elif kind == "butterfly":
-        p=c.beginPath(); p.moveTo(0,0); p.curveTo(-size*.2,size*.72,-size*.9,size*.83,-size*.73,size*.3); p.curveTo(-size*.95,-size*.34,-size*.34,-size*.51,0,0); p.curveTo(size*.34,-size*.51,size*.95,-size*.34,size*.73,size*.3); p.curveTo(size*.9,size*.83,size*.2,size*.72,0,0); c.drawPath(p)
-        line(c,0,-size*.34,0,size*.42,2); c.arc(-size*.28,size*.32,size*.02,size*.58,10,80); c.arc(-size*.02,size*.32,size*.28,size*.58,90,80)
-    elif kind == "kite":
-        p=c.beginPath(); p.moveTo(0,size*.82); p.lineTo(size*.58,0); p.lineTo(0,-size*.76); p.lineTo(-size*.58,0); p.close(); c.drawPath(p); line(c,0,size*.82,0,-size*.76,1.1); line(c,-size*.58,0,size*.58,0,1.1)
-        p=c.beginPath(); p.moveTo(0,-size*.76); p.curveTo(size*.2,-size*.98,-size*.17,-size*1.1,size*.08,-size*1.24); c.drawPath(p)
-    elif kind == "cookie":
-        c.circle(0,0,size*.72,stroke=1,fill=0)
-        c.circle(0,0,size*.58,stroke=1,fill=0)
-        c.setFillColor(INK)
-        for dx,dy,r in [(-.33,.22,.10),(.18,.35,.10),(.38,-.2,.11),(-.23,-.32,.10),(.04,-.05,.11)]: c.circle(dx*size,dy*size,r*size,stroke=0,fill=1)
-    elif kind == "balloon":
-        p=c.beginPath(); p.moveTo(0,-size*.51); p.curveTo(-size*.14,-size*.32,-size*.66,-size*.21,-size*.66,size*.25); p.curveTo(-size*.66,size*.99,size*.66,size*.99,size*.66,size*.25); p.curveTo(size*.66,-size*.21,size*.14,-size*.32,0,-size*.51); p.close(); c.drawPath(p)
-        line(c,0,-size*.51,0,-size*.66,1.3); p=c.beginPath(); p.moveTo(0,-size*.66); p.curveTo(size*.12,-size*.9,-size*.1,-size*1.05,size*.08,-size*1.18); c.drawPath(p)
-    elif kind == "shell":
-        p=c.beginPath(); p.moveTo(-size*.68,-size*.34); p.curveTo(-size*.64,size*.08,-size*.45,size*.6,0,size*.74); p.curveTo(size*.45,size*.6,size*.64,size*.08,size*.68,-size*.34); p.close(); c.drawPath(p)
-        for dx in [-.47,-.24,0,.24,.47]: line(c,0,-size*.32,dx*size,size*(.64-abs(dx)*.22),1.1)
-        c.arc(-size*.68,-size*.52,size*.68,-size*.16,0,180)
-    elif kind == "star":
-        p=c.beginPath()
-        for i in range(10):
-            import math
-            a=math.pi/2+i*math.pi/5; r=size*(.78 if i%2==0 else .35); px=math.cos(a)*r; py=math.sin(a)*r
-            (p.moveTo if i==0 else p.lineTo)(px,py)
-        p.close(); c.drawPath(p)
-    c.restoreState()
+    if kind not in ART or not ART[kind].exists(): raise FileNotFoundError(f"Missing illustration for {kind}: {ART.get(kind)}")
+    image=ImageReader(str(ART[kind])); iw,ih=image.getSize()
+    box=size*1.9; factor=min(box/iw,box/ih); w,h=iw*factor,ih*factor
+    c.drawImage(image,x-w/2,y-h/2,w,h,mask="auto")
 
 def draw_page(c, number, prompt, kind):
     left, right = 46, W-46

@@ -17,7 +17,10 @@ INK, MUTED, LINE = "#273a33", "#52645c", "#829088"
 GREEN, PALE, FAINT = "#2f7866", "#f1f5f2", "#d8dfda"
 pdfmetrics.registerFont(UnicodeCIDFont(FONT))
 ART_DIR = ROOT / "assets/illustrations"
-ART = {kind: ART_DIR / f"{filename}.png" for kind, filename in {"dog":"dog", "cow":"cow", "horse":"horse", "chair":"chair", "bubbles":"bubbles", "fox":"fox", "oni":"oni", "bird":"pigeon", "parrot":"parrot", "omelet":"omelet", "pillow":"pillow-v2"}.items()}
+ART = {kind: ART_DIR / f"{filename}.png" for kind, filename in {
+    "dog":"dog", "cow":"cow", "horse":"horse", "chair":"chair", "bubbles":"bubbles", "fox":"fox", "oni":"oni", "bird":"pigeon", "parrot":"parrot", "omelet":"omelet", "pillow":"pillow-v2",
+    "duck":"duck", "fan":"fan", "book":"book", "candy":"candy", "dish":"dish", "umbrella":"umbrella", "fish":"fish", "octopus":"octopus", "squid":"squid", "cat":"cat", "flower":"spring-flower", "crab":"crab", "turtle":"turtle", "car":"car", "top":"top", "clock":"clock", "tire":"tire", "shoe":"shoes", "squirrel":"squirrel", "balloon":"balloon", "lion":"lion", "mushroom":"mushroom", "snow":"snowflake", "icecream":"icecream", "shrimp":"shrimp", "monkey":"monkey", "orange":"orange", "beans":"beans",
+}.items()}
 
 # Each item is (Japanese label, simple black-line pictogram). Answers are
 # determined only by the first kana in the printed label, never by inference.
@@ -74,112 +77,14 @@ def stroke(c, width=1.7):
 
 
 def icon(c, kind, x, y, scale=1):
-    """Original compact line pictograms, drawn directly as vector paths."""
-    c.saveState(); c.translate(x, y); c.scale(scale, scale); stroke(c)
-    if kind in ART:
-        image = ImageReader(str(ART[kind])); iw, ih = image.getSize()
-        box_w, box_h = 56, 47
-        factor = min(box_w / iw, box_h / ih)
-        w, h = iw * factor, ih * factor
-        c.drawImage(image, -w / 2, -h / 2, w, h, mask="auto")
-        c.restoreState()
-        return
-    if kind in ("flower",):
-        for a in range(0, 360, 72):
-            c.saveState(); c.rotate(a); c.ellipse(-5, 5, 5, 17, stroke=1, fill=0); c.restoreState()
-        c.circle(0, 0, 4, stroke=1, fill=0); c.line(0, -7, 0, -22); c.line(0, -17, 8, -13)
-    elif kind in ("dog", "cat", "fox", "rabbit", "monkey", "cow", "horse", "duck", "bird", "parrot", "oni", "turtle", "lion", "squirrel"):
-        c.ellipse(-17, -12, 17, 12, stroke=1, fill=0)
-        if kind == "lion": c.circle(0, 4, 22, stroke=1, fill=0)
-        if kind == "squirrel": c.arc(2, -20, 24, 8, 270, 220); c.circle(-13, 14, 5, stroke=1, fill=0)
-        if kind in ("rabbit",): c.ellipse(-11, 10, -5, 28, stroke=1, fill=0); c.ellipse(4, 10, 10, 28, stroke=1, fill=0)
-        elif kind in ("cat", "fox", "oni"):
-            p=c.beginPath(); p.moveTo(-13,7); p.lineTo(-17,21); p.lineTo(-5,14); p.lineTo(1,14); p.lineTo(15,21); p.lineTo(12,7); c.drawPath(p)
-        elif kind in ("duck", "bird", "parrot"):
-            c.circle(10, 9, 8, stroke=1, fill=0); p=c.beginPath(); p.moveTo(17,10); p.lineTo(24,7); p.lineTo(17,4); c.drawPath(p)
-            c.ellipse(-8,-4,7,5,stroke=1,fill=0); c.line(-5,-11,-5,-16); c.line(4,-11,4,-16)
-        elif kind == "turtle":
-            c.arc(-13,-4,13,17,0,180); c.line(-13,5,13,5); c.circle(18,3,4,stroke=1,fill=0)
-        else:
-            c.circle(11, 10, 8, stroke=1, fill=0); c.line(16,3,23,0); c.line(-5,-11,-5,-17); c.line(7,-11,7,-17)
-        c.circle(13, 11, 0.8, stroke=1, fill=1); c.line(-17,0,-23,5)
-    elif kind in ("chair",):
-        c.rect(-11,-15,22,3,stroke=1,fill=0); c.line(-9,-12,-9,9); c.line(9,-12,9,9); c.line(-9,9,9,9); c.line(-9,9,-9,22); c.line(9,9,9,22); c.line(-9,22,9,22)
-    elif kind == "fan":
-        c.ellipse(-17,-19,17,15,stroke=1,fill=0); c.circle(0,-3,3,stroke=1,fill=0)
-        for a in (0,120,240):
-            c.saveState(); c.rotate(a); c.wedge(-10,-3,10,17,35,110,stroke=1,fill=0); c.restoreState()
-        c.line(0,-6,0,-23)
-    elif kind == "book":
-        c.roundRect(-18,-20,36,40,3,stroke=1,fill=0); c.line(0,-18,0,18); c.line(-13,10,-4,10); c.line(4,10,13,10)
-    elif kind == "dish":
-        c.ellipse(-23,-8,23,8,stroke=1,fill=0); c.arc(-17,-3,17,7,180,180)
-    elif kind == "sea":
-        for yy in (-8,0,8):
-            p=c.beginPath(); p.moveTo(-23,yy); p.curveTo(-15,yy+7,-8,yy-7,0,yy); p.curveTo(8,yy+7,15,yy-7,23,yy); c.drawPath(p)
-    elif kind == "tire":
-        c.circle(0,0,19,stroke=1,fill=0); c.circle(0,0,9,stroke=1,fill=0)
-    elif kind == "snow":
-        for a in (0,60,120):
-            c.saveState(); c.rotate(a); c.line(-19,0,19,0); c.line(13,0,9,4); c.line(13,0,9,-4); c.line(-13,0,-9,4); c.line(-13,0,-9,-4); c.restoreState()
-    elif kind in ("umbrella",):
-        c.arc(-23,-2,23,23,0,180); c.line(0,20,0,-18); c.arc(-7,-23,7,-10,180,180)
-    elif kind in ("pencil",):
-        c.saveState(); c.rotate(-35); c.roundRect(-5,-20,10,39,2,stroke=1,fill=0); c.line(-5,13,5,13); c.line(-3,-20,0,-27); c.line(3,-20,0,-27); c.restoreState()
-    elif kind in ("candy", "icecream", "orange", "strawberry"):
-        if kind == "candy":
-            c.circle(0,0,11,stroke=1,fill=0); c.line(-10,4,-19,10); c.line(-10,-4,-19,-10); c.line(10,4,19,10); c.line(10,-4,19,-10)
-        elif kind == "icecream":
-            p=c.beginPath(); p.moveTo(-12,4); p.lineTo(12,4); p.lineTo(0,-23); p.close(); c.drawPath(p); c.circle(0,13,12,stroke=1,fill=0)
-        elif kind == "strawberry":
-            p=c.beginPath(); p.moveTo(-14,9); p.curveTo(-15,-3,-5,-19,0,-22); p.curveTo(8,-16,17,-4,13,8); p.close(); c.drawPath(p); c.line(-10,10,-2,17); c.line(0,7,1,18); c.line(5,9,12,14)
-        else: c.circle(0,0,16,stroke=1,fill=0); c.line(0,15,4,22); c.ellipse(2,17,15,22,stroke=1,fill=0)
-    elif kind in ("rice", "egg"):
-        if kind == "egg": c.ellipse(-12,-20,12,20,stroke=1,fill=0)
-        else:
-            p=c.beginPath(); p.moveTo(-18,-12); p.lineTo(-17,12); p.lineTo(0,22); p.lineTo(17,12); p.lineTo(18,-12); p.close(); c.drawPath(p); c.circle(0,5,3,stroke=1,fill=0); c.circle(-8,-4,2,stroke=1,fill=0); c.circle(8,-4,2,stroke=1,fill=0)
-    elif kind in ("car",):
-        p=c.beginPath(); p.moveTo(-22,-8); p.lineTo(-18,5); p.lineTo(-8,5); p.lineTo(-2,14); p.lineTo(12,14); p.lineTo(19,4); p.lineTo(23,0); p.lineTo(23,-10); p.close(); c.drawPath(p); c.circle(-12,-10,5,stroke=1,fill=0); c.circle(13,-10,5,stroke=1,fill=0); c.line(0,5,12,5)
-    elif kind in ("crab",):
-        c.ellipse(-13,-8,13,9,stroke=1,fill=0); c.circle(-7,14,4,stroke=1,fill=0); c.circle(7,14,4,stroke=1,fill=0)
-        for side in (-1,1):
-            for yy in (-3,3): c.line(side*12,yy,side*22,yy+6)
-        c.arc(-23,9,-13,21,0,150); c.arc(13,9,23,21,30,150)
-    elif kind in ("fish", "squid", "shrimp"):
-        if kind == "squid":
-            p=c.beginPath(); p.moveTo(-12,-5); p.lineTo(-10,12); p.lineTo(0,23); p.lineTo(10,12); p.lineTo(12,-5); p.close(); c.drawPath(p)
-            for dx in (-9,-3,3,9): c.line(dx,-5,dx*1.2,-21)
-        elif kind == "shrimp":
-            c.arc(-14,-9,15,12,180,180); c.arc(-9,-13,19,8,180,180); c.circle(17,7,5,stroke=1,fill=0); c.line(19,12,23,18); c.line(15,12,15,18)
-        else:
-            p=c.beginPath(); p.moveTo(-18,0); p.curveTo(-8,15,10,15,18,0); p.curveTo(10,-15,-8,-15,-18,0); p.close(); c.drawPath(p); p=c.beginPath(); p.moveTo(17,0); p.lineTo(26,9); p.lineTo(26,-9); p.close(); c.drawPath(p); c.circle(9,4,1,stroke=1,fill=1)
-    elif kind in ("octopus",):
-        c.arc(-14,2,14,26,0,180); c.line(-14,14,-14,5)
-        for x0 in (-13,-7,0,7,13): c.line(x0,5,x0+(-3 if x0<0 else 3),-18)
-        c.circle(-5,13,1,stroke=1,fill=1); c.circle(5,13,1,stroke=1,fill=1)
-    elif kind in ("top",):
-        p=c.beginPath(); p.moveTo(0,20); p.lineTo(17,0); p.lineTo(0,-15); p.lineTo(-17,0); p.close(); c.drawPath(p); c.line(0,-15,0,-25)
-    elif kind in ("clock",):
-        c.circle(0,0,18,stroke=1,fill=0); c.line(0,0,0,12); c.line(0,0,10,-5)
-        for a in range(0,360,30):
-            c.saveState(); c.rotate(a); c.line(0,14,0,16); c.restoreState()
-    elif kind in ("shoe",):
-        p=c.beginPath(); p.moveTo(-20,-8); p.curveTo(-8,-7,-8,8,0,9); p.lineTo(10,3); p.curveTo(14,-2,22,-3,22,-10); p.lineTo(22,-15); p.lineTo(-19,-15); p.close(); c.drawPath(p); c.line(-12,-10,15,-10)
-    elif kind in ("balloon",):
-        c.ellipse(-13,-7,13,23,stroke=1,fill=0); c.line(0,-7,0,-13); c.line(0,-13,5,-18)
-    elif kind in ("pillow",):
-        c.roundRect(-20,-13,40,26,7,stroke=1,fill=0); c.line(-13,0,-8,4); c.line(13,0,8,4)
-    elif kind in ("beans",):
-        for dx,dy in ((-10,5),(0,0),(10,-5)): c.ellipse(dx-10,dy-5,dx+10,dy+5,stroke=1,fill=0)
-    elif kind in ("trumpet",):
-        c.line(-19,-3,9,-3); c.line(-19,3,9,3); c.line(-19,-3,-19,3); c.line(9,-3,9,3); c.line(9,0,18,8); c.line(18,8,23,8); c.circle(-13,0,1,stroke=1,fill=0)
-    elif kind in ("mushroom",):
-        c.ellipse(-19,3,19,20,stroke=1,fill=0); c.roundRect(-7,-18,14,21,5,stroke=1,fill=0); c.circle(-9,12,2,stroke=1,fill=0); c.circle(8,11,2,stroke=1,fill=0)
-    elif kind in ("snowman",):
-        c.circle(0,-8,14,stroke=1,fill=0); c.circle(0,13,10,stroke=1,fill=0); c.circle(-3,15,1,stroke=1,fill=1); c.circle(3,15,1,stroke=1,fill=1); c.line(0,8,6,6)
-    else:
-        c.circle(0,0,16,stroke=1,fill=0)
-    c.restoreState()
+    """Place one subject-specific original line illustration, centered in its box."""
+    if kind not in ART or not ART[kind].exists():
+        raise FileNotFoundError(f"Missing illustration for {kind}: {ART.get(kind)}")
+    image = ImageReader(str(ART[kind])); iw, ih = image.getSize()
+    box_w, box_h = 56 * scale, 47 * scale
+    factor = min(box_w / iw, box_h / ih)
+    w, h = iw * factor, ih * factor
+    c.drawImage(image, x - w / 2, y - h / 2, w, h, mask="auto")
 
 
 def page(c, no, script, targets, items):

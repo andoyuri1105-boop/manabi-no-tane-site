@@ -47,65 +47,15 @@ def ellipse(c,x,y,rx,ry=None,w=1.6):
     if ry is None: ry=rx
     c.setStrokeColor(INK); c.setLineWidth(w); c.ellipse(x-rx,y-ry,x+rx,y+ry,stroke=1,fill=0)
 def circle(c,x,y,r,w=1.5): ellipse(c,x,y,r,r,w)
+ART_DIR = ROOT / 'assets/illustrations'
+ART = {kind: ART_DIR / f'{file}.png' for kind,file in {
+ 'rain':'candy','dog':'dog','cow':'cow','strawberry':'strawberry','cat':'cat','umbrella':'umbrella','rabbit':'rabbit','shoes':'shoes','apple':'apple','star':'star','pencil':'pencil','turtle':'turtle','bear':'bear','fish':'fish','riceball':'riceball','boat':'boat','octopus':'octopus','pillow':'pillow-v2','clock':'clock','airplane':'airplane','flower':'spring-flower'
+}.items()}
 def draw_icon(c,kind,cx,cy,s=42):
-    if kind=='pillow':
-        image=ImageReader(str(ROOT/'assets/illustrations/pillow-v2.png')); iw,ih=image.getSize();
-        factor=min(58/iw,48/ih); c.drawImage(image,cx-iw*factor/2,cy-ih*factor/2,iw*factor,ih*factor,mask='auto'); return
-    c.saveState(); c.translate(cx,cy); c.scale(s/42,s/42)
-    # Original, monochrome vector drawings authored for this worksheet.
-    if kind=='rain':
-        path(c,[(-14,7),(-11,12),(-5,14),(0,13),(6,15),(12,12),(15,8),(12,3),(6,2),(-7,2),(-13,4)],True)
-        for x in [-9,0,9]: path(c,[(x+2,-2),(x,-5),(x-2,-10)])
-    elif kind in ('dog','bear','cat','rabbit','cow'):
-        circle(c,0,1,13)
-        if kind=='dog': ellipse(c,-12,5,5,8); ellipse(c,12,5,5,8); ellipse(c,0,-4,7,5); circle(c,0,-2,1.2)
-        elif kind=='bear': circle(c,-9,12,4); circle(c,9,12,4); ellipse(c,0,-5,7,5); circle(c,0,-2,1.2)
-        elif kind=='cat': path(c,[(-12,8),(-13,17),(-4,12)]); path(c,[(12,8),(13,17),(4,12)]); path(c,[(-5,-2),(-2,-3),(0,-2),(2,-3),(5,-2)])
-        elif kind=='rabbit': ellipse(c,-6,18,3,10); ellipse(c,6,18,3,10); ellipse(c,0,-5,7,5)
-        else: ellipse(c,-8,14,5,4); ellipse(c,8,14,5,4); path(c,[(-12,8),(-16,14),(-11,13)]); path(c,[(12,8),(16,14),(11,13)])
-        circle(c,-5,3,1); circle(c,5,3,1); path(c,[(-3,-7),(0,-9),(3,-7)])
-    elif kind=='strawberry':
-        path(c,[(-13,9),(-8,13),(-3,11),(0,15),(4,11),(10,13),(13,8),(10,-3),(5,-13),(0,-16),(-6,-12),(-11,-3)],True)
-        path(c,[(-11,10),(-5,16),(0,11),(5,16),(11,10)])
-        for x,y in [(-7,3),(2,4),(8,2),(-4,-4),(4,-6),(0,-11)]: line(c,x,y,x+1,y-2,1)
-    elif kind=='shoes':
-        path(c,[(-16,-3),(-12,1),(-8,12),(-3,12),(-1,0),(5,-4),(13,-5),(16,-10),(12,-13),(-12,-12),(-16,-9)],True)
-        line(c,-11,-5,7,-6); line(c,-8,-1,1,-1)
-    elif kind=='apple':
-        path(c,[(0,11),(-5,14),(-12,8),(-14,0),(-11,-10),(-5,-15),(0,-12),(6,-15),(12,-10),(14,0),(11,9),(5,14),(0,11)],True)
-        line(c,0,11,1,17); path(c,[(1,15),(5,19),(11,17),(7,13)])
-    elif kind=='star':
-        pts=[]
-        for i in range(10):
-            a=math.pi/2+i*math.pi/5; r=17 if i%2==0 else 7
-            pts.append((math.cos(a)*r,math.sin(a)*r))
-        path(c,pts,True)
-    elif kind=='pencil':
-        c.saveState(); c.rotate(42); path(c,[(-4,-16),(4,-16),(4,14),(-4,14)],True); path(c,[(-4,14),(0,21),(4,14)],True); line(c,-4,9,4,9); c.restoreState()
-    elif kind=='turtle':
-        ellipse(c,0,1,14,9); path(c,[(-12,2),(-5,9),(3,9),(12,2)],False); circle(c,16,1,4); [circle(c,x,-10,3) for x in [-8,8]]; path(c,[(-15,-2),(-19,-6),(-14,-5)])
-    elif kind=='fish':
-        path(c,[(-14,0),(-8,8),(2,10),(12,5),(14,0),(12,-5),(2,-10),(-8,-8)],True); path(c,[(12,0),(19,8),(19,-8)],True); circle(c,7,3,1); path(c,[(-2,0),(3,4),(3,-4),(-2,0)])
-    elif kind=='riceball':
-        path(c,[(-15,-10),(-12,2),(0,17),(12,2),(15,-10)],True); path(c,[(-10,-4),(-8,2),(0,11),(8,2),(10,-4)],True); [circle(c,x,y,1) for x,y in [(-5,2),(0,5),(5,2)]]
-    elif kind=='boat':
-        path(c,[(-17,-4),(17,-4),(10,-14),(-9,-14)],True); path(c,[(-2,-3),(-2,15),(12,2),(12,-2)],True); line(c,-6,0,-6,12)
-    elif kind=='umbrella':
-        path(c,[(-17,2),(-12,10),(-6,14),(0,16),(6,14),(12,10),(17,2)],True); path(c,[(-17,2),(-11,0),(-6,2),(0,0),(6,2),(11,0),(17,2)]); line(c,0,2,0,-11); path(c,[(0,-11),(2,-16),(7,-16),(9,-12)])
-    elif kind=='octopus':
-        ellipse(c,0,6,11,10); circle(c,-4,8,1); circle(c,4,8,1); path(c,[(-9,0),(-13,-4),(-13,-10)]); path(c,[(-4,-2),(-5,-8),(-4,-13)]); path(c,[(3,-2),(5,-8),(4,-13)]); path(c,[(9,0),(14,-4),(14,-10)])
-    elif kind=='pillow':
-        path(c,[(-15,-10),(-11,13),(11,13),(15,-10),(0,-14)],True); path(c,[(-10,-7),(-8,8),(8,8),(10,-7)])
-    elif kind=='clock':
-        circle(c,0,0,16,2); line(c,0,0,0,10,2); line(c,0,0,8,-4,2)
-        for a in range(0,360,30):
-            r=12; x=math.sin(math.radians(a))*r; y=math.cos(math.radians(a))*r; circle(c,x,y,.7,1)
-    elif kind=='airplane':
-        path(c,[(-18,-3),(-4,-3),(1,-14),(5,-14),(5,-3),(16,0),(18,3),(5,2),(5,10),(10,14),(9,16),(0,12),(-4,3),(-18,2)],True)
-    elif kind=='flower':
-        for a in range(0,360,72): circle(c,math.cos(math.radians(a))*7,math.sin(math.radians(a))*7,5)
-        circle(c,0,0,3); line(c,0,-12,0,-20); path(c,[(0,-16),(6,-12),(10,-15),(5,-19),(0,-18)])
-    c.restoreState()
+    if kind not in ART or not ART[kind].exists(): raise FileNotFoundError(f'Missing illustration for {kind}: {ART.get(kind)}')
+    image=ImageReader(str(ART[kind])); iw,ih=image.getSize()
+    factor=min(62/iw,52/ih); w,h=iw*factor,ih*factor
+    c.drawImage(image,cx-w/2,cy-h/2,w,h,mask='auto')
 
 def page(c,n,sound,items):
     L,R=42,W-42

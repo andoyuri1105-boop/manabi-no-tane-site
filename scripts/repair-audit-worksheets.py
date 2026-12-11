@@ -106,10 +106,9 @@ def build_leaf_maze(c):
         if s['S']: c.line(x0,y0,x1,y0)
         if s['W']: c.line(x0,y0,x0,y1)
     label(c,left-3,top-8,'スタート',8,INK,'right'); label(c,left+cols*cell+4,bottom+5,'ゴール',8,INK)
-    # small paired leaves decorate the outer edge without entering the route
-    c.setStrokeColor(HexColor('#8aa193')); c.setLineWidth(1)
-    for x in (105,160,215,270,325,380,435,490):
-        c.ellipse(x,top+15,x+13,top+22,stroke=1,fill=0); c.ellipse(x+11,top+22,x+24,top+29,stroke=1,fill=0)
+    # One subject-specific leaf illustration decorates the outer edge, clear of the maze.
+    leaf=ImageReader(str(ART/'leaf.png'))
+    c.drawImage(leaf,W/2-16,top+10,32,32,preserveAspectRatio=True,anchor='c',mask='auto')
     label(c,42,201,'道を指でたどってから、えんぴつで進みましょう。',8,MID)
     footer(c)
 
