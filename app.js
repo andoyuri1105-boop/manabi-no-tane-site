@@ -26,26 +26,26 @@ materials.push({id:'word-making',title:'ことばをつくろう',age:'年長〜
 // 「次の一歩」は教材の内容がつながる組だけを明示。教材に合う声かけも各教材で個別に設定。
 const learningNotes={
 'kana-trace-hiragana':{stage:'じぶんでできた',voice:['「この文字のどこから書き始める？」','「前より書きやすくなったところはある？」'],interests:['ことば','文字'],next:['word-making','first-sound-word-search']},
-'first-sound-word-search':{stage:'みてみる',voice:['「絵の名前を言うと、最初はどんな音かな？」','「同じ音から始まるもの、ほかにもある？」'],interests:['ことば','のりもの'],next:['kana-search','kana-trace-hiragana']},
+'first-sound-word-search':{stage:'みてみる',voice:['「絵の名前を言うと、最初はどんな音かな？」','「同じ音から始まるもの、ほかにもある？」'],interests:['ことば'],next:['kana-search','kana-trace-hiragana']},
 'kana-trace-katakana':{stage:'やってみる',voice:['「ひらがなと形がちがうところはどこかな？」','「見本を見て、ゆっくりなぞってみようか」'],interests:['ことば','文字'],next:['kana-search']},
 'count-numbers':{stage:'みてみる',voice:['「いくつあるかな？指でひとつずつ数えてみよう」','「数えた数と同じ数字はどれかな？」'],interests:['数字','おでかけ'],next:['more-which','number-10']},
 'number-10':{stage:'やってみる',voice:['「数えたものと数字を、どうやって確かめた？」','「おうちにも同じ数のものはあるかな？」'],interests:['数字'],next:['count-numbers','number-bundles-10']},
 'number-bundles-10':{stage:'やってみる',voice:['「10になるには、あといくつかな？」','「別の分け方でも10にできるかな？」'],interests:['数字','形'],next:['number-order','more-which']},
-'number-maze':{stage:'じぶんでできた',voice:['「次の数字はどこにあるかな？」','「行き止まりから、どうやって戻ればいい？」'],interests:['数字','のりもの'],next:['number-order','number-path']},
+'number-maze':{stage:'じぶんでできた',voice:['「次の数字はどこにあるかな？」','「行き止まりから、どうやって戻ればいい？」'],interests:['数字'],next:['number-order','number-path']},
 'leaf-maze':{stage:'やってみる',voice:['「道が分かれるところを見つけた？」','「指でたどると、どっちへ進めそう？」'],interests:['季節','形'],next:['number-maze']},
 'spot-picnic':{stage:'やってみる',voice:['「二つの絵で、最初に気づいた違いはどこ？」','「ほかの場所も、同じように見比べてみよう」'],interests:['おでかけ','形'],next:['shape-match']},
 'spring-color':{stage:'みてみる',voice:['「春の花、どんな色に見える？」','「この花のまわりには、何がいそうかな？」'],interests:['季節','形'],next:['summer-color','winter-count']},
 'shape-match':{stage:'みてみる',voice:['「おうちの中に、丸や三角はあるかな？」','「この形を組み合わせると、何に見える？」'],interests:['形','おでかけ'],next:['spot-picnic','leaf-maze']},
 'clock-half':{stage:'じぶんでできた',voice:['「短い針と長い針、どちらから見た？」','「おやつの時間は、時計のどこかな？」'],interests:['数字','おでかけ'],next:[]},
 'vehicle-cards':{stage:'みてみる',voice:['「この乗りもの、どんな音がするかな？」','「どこで見かけたことがある？」'],interests:['のりもの','ことば','おでかけ'],next:['word-vehicles','first-sound-word-search']},
-'number-path':{stage:'やってみる',voice:['「次につなぐ数はどれかな？」','「星までの道、数字を声に出して進もう」'],interests:['数字','のりもの'],next:['number-maze','number-order']},
+'number-path':{stage:'やってみる',voice:['「次につなぐ数はどれかな？」','「星までの道、数字を声に出して進もう」'],interests:['数字'],next:['number-maze','number-order']},
 'number-order':{stage:'やってみる',voice:['「この数のひとつ前は何かな？」','「順番を確かめるとき、どこを見る？」'],interests:['数字'],next:['number-maze','number-bundles-10']},
-'summer-color':{stage:'みてみる',voice:['「海の生きものは、どんな色かな？」','「海の中で、どんなふうに過ごしていると思う？」'],interests:['季節','のりもの'],next:['winter-count','spring-color']},
-'word-vehicles':{stage:'じぶんでできた',voice:['「見つけた乗りものの名前、声に出して読める？」','「どんなところを走る乗りものかな？」'],interests:['のりもの','ことば'],next:['vehicle-cards','first-sound-word-search']},
+'summer-color':{stage:'みてみる',voice:['「海の生きものは、どんな色かな？」','「海の中で、どんなふうに過ごしていると思う？」'],interests:['季節'],next:['winter-count','spring-color']},
+'word-vehicles':{stage:'じぶんでできた',voice:['「見つけた乗りものの名前、声に出して読める？」','「どんなところを走る乗りものかな？」'],interests:['のりもの','ことば'],next:['vehicle-cards']},
 'winter-count':{stage:'みてみる',voice:['「雪だるまはいくつあるかな？指で数えてみよう」','「数えたものに、数字をつけるとしたら？」'],interests:['季節','数字'],next:['count-numbers','number-10']},
 'more-which':{stage:'やってみる',voice:['「どちらから数えると、比べやすいかな？」','「同じ数かどうか、どうしたら確かめられる？」'],interests:['数字','形'],next:['number-bundles-10','count-numbers']},
 'kana-search':{stage:'やってみる',voice:['「探す文字を声に出して、絵の名前を見てみよう」','「見つけた文字は、どこにあったかな？」'],interests:['ことば','文字'],next:['kana-trace-hiragana','kana-trace-katakana']},
-'word-making':{stage:'じぶんでできた',voice:['「文字を並べかえると、どんな言葉になるかな？」','「できた言葉を声に出して読んでみよう」'],interests:['ことば','のりもの'],next:['first-sound-word-search','vehicle-cards']}
+'word-making':{stage:'じぶんでできた',voice:['「文字を並べかえると、どんな言葉になるかな？」','「できた言葉を声に出して読んでみよう」'],interests:['ことば'],next:['first-sound-word-search','vehicle-cards']}
 };
 materials.forEach(m=>{const note=learningNotes[m.id];if(!note)return;Object.assign(m,note);if(m.pdf&&!m.previewPages){const suffix=m.pdf.includes('?')?m.pdf.slice(m.pdf.indexOf('?')):'';const file=m.pdf.split('/').pop().split('?')[0].replace('.pdf','');m.previewPages=Array.from({length:m.pages},(_,i)=>`assets/previews/${file}-page-${i+1}.png${suffix}`)}});
 const topics=[['ひらがな','あ','ことば'],['カタカナ','ア','ことば'],['国語','あ','国語'],['数字','123','数字'],['ぬりえ','✿','図工'],['迷路','↝','思考'],['間違い探し','◉','思考'],['時計','◷','算数'],['季節の行事','☼','季節'],['形あそび','△','図形'],['カード','◇','ことば'],['ことば','あ','ことば']];
