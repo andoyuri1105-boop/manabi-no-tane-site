@@ -1,1 +1,229 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJCdWlsZCB0aGUgMTAtcGFnZSBudW1iZXJlZCBtYXplIHdvcmtzaGVldCwgcHJldmlld3MsIGFuZCBTVkcgdGh1bWJuYWlsLiIiIgpmcm9tIGNvbGxlY3Rpb25zIGltcG9ydCBkZXF1ZQpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKaW1wb3J0IHJhbmRvbQppbXBvcnQgc3VicHJvY2VzcwoKZnJvbSByZXBvcnRsYWIubGliLnBhZ2VzaXplcyBpbXBvcnQgQTQKZnJvbSByZXBvcnRsYWIucGRmYmFzZSBpbXBvcnQgcGRmbWV0cmljcwpmcm9tIHJlcG9ydGxhYi5wZGZiYXNlLmNpZGZvbnRzIGltcG9ydCBVbmljb2RlQ0lERm9udApmcm9tIHJlcG9ydGxhYi5wZGZnZW4gaW1wb3J0IGNhbnZhcwoKUk9PVCA9IFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnRzWzFdClBERiA9IFJPT1QgLyAiYXNzZXRzL3BkZnMvbnVtYmVyLW1hemUucGRmIgpQUkVWSUVXUyA9IFJPT1QgLyAiYXNzZXRzL3ByZXZpZXdzIgpUSFVNQiA9IFJPT1QgLyAiYXNzZXRzL3RodW1icy9udW1iZXItbWF6ZS5zdmciCkNPTFMsIFJPV1MgPSAxNSwgMTMKUEFHRV9OVU1CRVJTID0gWzUsIDcsIDEwLCAxMCwgMTAsIDEyLCAxNCwgMTYsIDE4LCAyMF0KTEVHQUwgPSAi5aSn5Lq644Gu5pa544G477ya5a625bqt5YaF44Gn44Gu5a2m57+S44Gr44GU5Yip55So44GP44Gg44GV44GE44CC5YaN6YWN5biD44O76Lui6LyJ44O76LKp5aOy44Gv56aB5q2i44Gn44GZ44CCIgoKCmRlZiBtYWtlX21hemUoc2VlZCk6CiAgICBybmcgPSByYW5kb20uUmFuZG9tKHNlZWQpCiAgICB3YWxscyA9IHsoeCwgeSk6IHsiTiI6IFRydWUsICJFIjogVHJ1ZSwgIlMiOiBUcnVlLCAiVyI6IFRydWV9CiAgICAgICAgICAgICBmb3IgeSBpbiByYW5nZShST1dTKSBmb3IgeCBpbiByYW5nZShDT0xTKX0KICAgIHNlZW4gPSB7KDAsIDApfQogICAgc3RhY2sgPSBbKDAsIDApXQogICAgZGlyZWN0aW9ucyA9IFsoMCwgLTEsICJOIiwgIlMiKSwgKDEsIDAsICJFIiwgIlciKSwKICAgICAgICAgICAgICAgICAgKDAsIDEsICJTIiwgIk4iKSwgKC0xLCAwLCAiVyIsICJFIildCiAgICB3aGlsZSBzdGFjazoKICAgICAgICB4LCB5ID0gc3RhY2tbLTFdCiAgICAgICAgY2hvaWNlcyA9IFsoeCArIGR4LCB5ICsgZHksIGEsIGIpIGZvciBkeCwgZHksIGEsIGIgaW4gZGlyZWN0aW9ucwogICAgICAgICAgICAgICAgICAgIGlmIDAgPD0geCArIGR4IDwgQ09MUyBhbmQgMCA8PSB5ICsgZHkgPCBST1dTCiAgICAgICAgICAgICAgICAgICAgYW5kICh4ICsgZHgsIHkgKyBkeSkgbm90IGluIHNlZW5dCiAgICAgICAgaWYgbm90IGNob2ljZXM6CiAgICAgICAgICAgIHN0YWNrLnBvcCgpCiAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgbngsIG55LCBzaWRlLCBvcHBvc2l0ZSA9IHJuZy5jaG9pY2UoY2hvaWNlcykKICAgICAgICB3YWxsc1soeCwgeSldW3NpZGVdID0gRmFsc2UKICAgICAgICB3YWxsc1sobngsIG55KV1bb3Bwb3NpdGVdID0gRmFsc2UKICAgICAgICBzZWVuLmFkZCgobngsIG55KSkKICAgICAgICBzdGFjay5hcHBlbmQoKG54LCBueSkpCgogICAgIyBTZWxlY3QgcGVyaW1ldGVyIG9wZW5pbmdzIHdob3NlIHVuaXF1ZSB0cmVlIHBhdGggaXMgbG9uZyBlbm91Z2ggZm9yIGFsbCAyMCBkaWdpdHMuCiAgICB0b3AgPSBbKHgsIDApIGZvciB4IGluIHJhbmdlKENPTFMpXQogICAgYm90dG9tID0gWyh4LCBST1dTIC0gMSkgZm9yIHggaW4gcmFuZ2UoQ09MUyldCgogICAgZGVmIHJvdXRlKHN0YXJ0LCBlbmQpOgogICAgICAgIHByZXZpb3VzID0ge3N0YXJ0OiBOb25lfQogICAgICAgIHF1ZXVlID0gZGVxdWUoW3N0YXJ0XSkKICAgICAgICB3aGlsZSBxdWV1ZToKICAgICAgICAgICAgY2VsbCA9IHF1ZXVlLnBvcGxlZnQoKQogICAgICAgICAgICBpZiBjZWxsID09IGVuZDoKICAgICAgICAgICAgICAgIGJyZWFrCiAgICAgICAgICAgIHgsIHkgPSBjZWxsCiAgICAgICAgICAgIGZvciBkeCwgZHksIHNpZGUsIF8gaW4gZGlyZWN0aW9uczoKICAgICAgICAgICAgICAgIG90aGVyID0gKHggKyBkeCwgeSArIGR5KQogICAgICAgICAgICAgICAgaWYgKDAgPD0gb3RoZXJbMF0gPCBDT0xTIGFuZCAwIDw9IG90aGVyWzFdIDwgUk9XUwogICAgICAgICAgICAgICAgICAgICAgICBhbmQgbm90IHdhbGxzW2NlbGxdW3NpZGVdIGFuZCBvdGhlciBub3QgaW4gcHJldmlvdXMpOgogICAgICAgICAgICAgICAgICAgIHByZXZpb3VzW290aGVyXSA9IGNlbGwKICAgICAgICAgICAgICAgICAgICBxdWV1ZS5hcHBlbmQob3RoZXIpCiAgICAgICAgb3V0ID0gW10KICAgICAgICBjZWxsID0gZW5kCiAgICAgICAgd2hpbGUgY2VsbCBpcyBub3QgTm9uZToKICAgICAgICAgICAgb3V0LmFwcGVuZChjZWxsKQogICAgICAgICAgICBjZWxsID0gcHJldmlvdXNbY2VsbF0KICAgICAgICByZXR1cm4gbGlzdChyZXZlcnNlZChvdXQpKQoKICAgIGNob2ljZXMgPSBbKHJvdXRlKGEsIGIpLCBhLCBiKSBmb3IgYSBpbiB0b3AgZm9yIGIgaW4gYm90dG9tXQogICAgcGF0aCwgc3RhcnQsIGdvYWwgPSBtYXgoY2hvaWNlcywga2V5PWxhbWJkYSBpdGVtOiBsZW4oaXRlbVswXSkpCiAgICBhc3NlcnQgbGVuKHBhdGgpID49IDQyLCBsZW4ocGF0aCkKICAgICMgQWRkIHRoZSB0d28gb3V0c2lkZSBvcGVuaW5ncy4gSW50ZXJpb3IgcGFzc2FnZXMgYWxyZWFkeSBmb3JtIGEgc3Bhbm5pbmcgdHJlZSwKICAgICMgc28gdGhlIHN0YXJ0LXRvLWdvYWwgcm91dGUgaGFzIGV4YWN0bHkgb25lIHNvbHV0aW9uLgogICAgd2FsbHNbc3RhcnRdWyJOIl0gPSBGYWxzZQogICAgd2FsbHNbZ29hbF1bIlMiXSA9IEZhbHNlCiAgICByZXR1cm4gd2FsbHMsIHBhdGgsIHN0YXJ0LCBnb2FsCgoKZGVmIGRyYXdfcGFnZShwZGYsIHBhZ2VfaW5kZXgsIG51bWJlcl9jb3VudCk6CiAgICB3YWxscywgcm91dGUsIHN0YXJ0LCBnb2FsID0gbWFrZV9tYXplKDEyODUwICsgcGFnZV9pbmRleCAqIDk3KQogICAgcGFnZV93aWR0aCwgcGFnZV9oZWlnaHQgPSBBNAogICAgY2VsbCA9IDI3LjAKICAgIG1hemVfd2lkdGgsIG1hemVfaGVpZ2h0ID0gQ09MUyAqIGNlbGwsIFJPV1MgKiBjZWxsCiAgICBsZWZ0ID0gKHBhZ2Vfd2lkdGggLSBtYXplX3dpZHRoKSAvIDIKICAgIGJvdHRvbSA9IDI1MgogICAgdG9wID0gYm90dG9tICsgbWF6ZV9oZWlnaHQKICAgIHJpZ2h0ID0gbGVmdCArIG1hemVfd2lkdGgKCiAgICBwZGYuc2V0RmlsbENvbG9yUkdCKDAuMTYsIDAuMjgsIDAuMjMpCiAgICBwZGYuc2V0Rm9udCgiSGVpc2VpS2FrdUdvLVc1IiwgOSkKICAgIHBkZi5kcmF3U3RyaW5nKDQyLCA4MDAsICLjgb7jgarjgbPjga7jgZ/jga3jgIDvvZzjgIDjgYrjgYbjgaHjg5fjg6rjg7Pjg4giKQogICAgcGRmLnNldFN0cm9rZUNvbG9yUkdCKDAuNzIsIDAuNzgsIDAuNzMpCiAgICBwZGYuc2V0TGluZVdpZHRoKDAuNykKICAgIHBkZi5saW5lKDQyLCA3ODksIHBhZ2Vfd2lkdGggLSA0MiwgNzg5KQoKICAgIHBkZi5zZXRGaWxsQ29sb3JSR0IoMC4wOCwgMC4xNCwgMC4xMSkKICAgIHBkZi5zZXRGb250KCJIZWlzZWlLYWt1R28tVzUiLCAyMikKICAgIHBkZi5kcmF3U3RyaW5nKDQyLCA3NTgsICLmlbDlrZfjga7jgoHjgYTjgo0iKQogICAgcGRmLnNldEZvbnQoIkhlaXNlaUtha3VHby1XNSIsIDEwKQogICAgcGRmLmRyYXdTdHJpbmcoNDIsIDczOCwgIuaVsOWtl+OCkumghueVquOBq+OBn+OBqeOCiuOBquOBjOOCieOAgeOCueOCv+ODvOODiOOBi+OCieOCtOODvOODq+OBuOmAsuOCgDEw44Oa44O844K444Gu6L+36Lev44Gn44GZ44CCIikKCiAgICBwZGYuc2V0RmlsbENvbG9yUkdCKDAuOTUsIDAuOTYsIDAuOTQpCiAgICBwZGYuc2V0U3Ryb2tlQ29sb3JSR0IoMC42OCwgMC43MywgMC42OSkKICAgIHBkZi5yb3VuZFJlY3QoNDIsIDY4NiwgcGFnZV93aWR0aCAtIDg0LCAzOSwgOCwgZmlsbD0xLCBzdHJva2U9MSkKICAgIHBkZi5zZXRGaWxsQ29sb3JSR0IoMC4xMiwgMC4xNywgMC4xNCkKICAgIHBkZi5zZXRGb250KCJIZWlzZWlLYWt1R28tVzUiLCA4LjQpCiAgICBwZGYuZHJhd1N0cmluZyg1MywgNzA5LCAi5a++6LGh5bm06b2i77ya5bm06ZW344Cc5bCPMeOAgOOAgOeUqOe0me+8mkE057im44O755m96buS5Y2w5Yi35a++5b+cIikKICAgIHBkZi5kcmF3U3RyaW5nKDUzLCA2OTUsICLjgqvjg4bjgrTjg6rvvJrmlbDlrZfjgIDjgIDpm6PmmJPluqbvvJrjgoTjgZXjgZfjgYTjgJzjgbXjgaTjgYbjgIDjgIDmiYDopoHmmYLplpPvvJrntIQxNeWIhu+8iOWFqDEw44Oa44O844K477yJ44CA44CA6YGT5YW377ya44GI44KT44G044GkIikKICAgIHBkZi5zZXRGb250KCJIZWlzZWlLYWt1R28tVzUiLCA5KQogICAgcGRmLmRyYXdSaWdodFN0cmluZyhwYWdlX3dpZHRoIC0gNDgsIDY3MCwgIuOBquOBvuOBiO+8ml9fX19fX19fX19fX19fX19fX19fX19fXyIpCgogICAgcGRmLnNldEZpbGxDb2xvclJHQigwLjA1LCAwLjA5LCAwLjA3KQogICAgcGRmLnNldEZvbnQoIkhlaXNlaUtha3VHby1XNSIsIDEzKQogICAgcGRmLmRyYXdDZW50cmVkU3RyaW5nKHBhZ2Vfd2lkdGggLyAyLCA2NDcsICLjgZnjgYbjgZjjgpLjgZjjgoXjgpPjgbDjgpPjgavjgaTjgarjgYTjgafjgIHjgrTjg7zjg6vjgpLjgoHjgZbjgZ3jgYYiKQogICAgcGRmLnNldEZvbnQoIkhlaXNlaUtha3VHby1XNSIsIDkpCiAgICBwZGYuZHJhd0NlbnRyZWRTdHJpbmcocGFnZV93aWR0aCAvIDIsIDYzMSwgZiJ7bnVtYmVyX2NvdW50feOBvuOBp+OBruOBmeOBhuOBmOOCkiAx44GL44KJ44GY44KF44KT44Gw44KT44Gr44Gf44Gp44KN44GG44CCIikKCiAgICAjIERyYXcgYWxsIGNlbGwgd2FsbHMuIE51bWJlciBjaXJjbGVzIGFyZSBjZW50ZXJlZCBpbiBjZWxscywgd2VsbCBjbGVhciBvZiB3YWxscy4KICAgIHBkZi5zZXRTdHJva2VDb2xvclJHQigwLjA1LCAwLjA3LCAwLjA2KQogICAgcGRmLnNldExpbmVXaWR0aCgxLjY1KQogICAgZm9yICh4LCB5KSwgc2lkZXMgaW4gd2FsbHMuaXRlbXMoKToKICAgICAgICB4MCwgeDEgPSBsZWZ0ICsgeCAqIGNlbGwsIGxlZnQgKyAoeCArIDEpICogY2VsbAogICAgICAgIHkxLCB5MCA9IHRvcCAtIHkgKiBjZWxsLCB0b3AgLSAoeSArIDEpICogY2VsbAogICAgICAgIGlmIHNpZGVzWyJOIl06IHBkZi5saW5lKHgwLCB5MSwgeDEsIHkxKQogICAgICAgIGlmIHNpZGVzWyJFIl06IHBkZi5saW5lKHgxLCB5MCwgeDEsIHkxKQogICAgICAgIGlmIHNpZGVzWyJTIl06IHBkZi5saW5lKHgwLCB5MCwgeDEsIHkwKQogICAgICAgIGlmIHNpZGVzWyJXIl06IHBkZi5saW5lKHgwLCB5MCwgeDAsIHkxKQoKICAgIHN4LCBzeSA9IGxlZnQgKyAoc3RhcnRbMF0gKyAwLjUpICogY2VsbCwgdG9wIC0gKHN0YXJ0WzFdICsgMC41KSAqIGNlbGwKICAgIGd4LCBneSA9IGxlZnQgKyAoZ29hbFswXSArIDAuNSkgKiBjZWxsLCB0b3AgLSAoZ29hbFsxXSArIDAuNSkgKiBjZWxsCiAgICBwZGYuc2V0Rm9udCgiSGVpc2VpS2FrdUdvLVc1IiwgOSkKICAgIHBkZi5kcmF3Q2VudHJlZFN0cmluZyhzeCwgdG9wICsgNSwgIuOCueOCv+ODvOODiCIpCiAgICBwZGYuZHJhd0NlbnRyZWRTdHJpbmcoZ3gsIGJvdHRvbSAtIDE3LCAi44K044O844OrIikKCiAgICAjIEV4YWN0bHkgb25lIGNvcHkgb2YgZWFjaCBudW1iZXIgaXMgcGxhY2VkIG9uIHRoZSB1bmlxdWUgc3RhcnQtZ29hbCByb3V0ZS4KICAgIG1hcmtlZCA9IFtdCiAgICBmb3IgdmFsdWUgaW4gcmFuZ2UoMSwgbnVtYmVyX2NvdW50ICsgMSk6CiAgICAgICAgaW5kZXggPSByb3VuZCh2YWx1ZSAqIChsZW4ocm91dGUpIC0gMSkgLyAobnVtYmVyX2NvdW50ICsgMSkpCiAgICAgICAgY2VsbF9wb3MgPSByb3V0ZVtpbmRleF0KICAgICAgICBtYXJrZWQuYXBwZW5kKGNlbGxfcG9zKQogICAgICAgIHgsIHkgPSBjZWxsX3BvcwogICAgICAgIGN4LCBjeSA9IGxlZnQgKyAoeCArIDAuNSkgKiBjZWxsLCB0b3AgLSAoeSArIDAuNSkgKiBjZWxsCiAgICAgICAgcGRmLnNldEZpbGxDb2xvclJHQigxLCAxLCAxKQogICAgICAgIHBkZi5zZXRTdHJva2VDb2xvclJHQigwLjA1LCAwLjA3LCAwLjA2KQogICAgICAgIHBkZi5zZXRMaW5lV2lkdGgoMS4yKQogICAgICAgIHBkZi5jaXJjbGUoY3gsIGN5LCA5LjIsIGZpbGw9MSwgc3Ryb2tlPTEpCiAgICAgICAgcGRmLnNldEZpbGxDb2xvclJHQigwLjAyLCAwLjA0LCAwLjAzKQogICAgICAgIHBkZi5zZXRGb250KCJIZWx2ZXRpY2EtQm9sZCIsIDEwIGlmIHZhbHVlIDwgMTAgZWxzZSA4LjMpCiAgICAgICAgcGRmLmRyYXdDZW50cmVkU3RyaW5nKGN4LCBjeSAtIDMuNSwgc3RyKHZhbHVlKSkKCiAgICBhc3NlcnQgbGVuKG1hcmtlZCkgPT0gbGVuKHNldChtYXJrZWQpKQogICAgYXNzZXJ0IFtyb3V0ZS5pbmRleChwb2ludCkgZm9yIHBvaW50IGluIG1hcmtlZF0gPT0gc29ydGVkKHJvdXRlLmluZGV4KHBvaW50KSBmb3IgcG9pbnQgaW4gbWFya2VkKQogICAgYXNzZXJ0IGxlbihyb3V0ZSkgPT0gbGVuKHNldChyb3V0ZSkpCgogICAgcGRmLnNldEZpbGxDb2xvclJHQigwLjA1LCAwLjA3LCAwLjA2KQogICAgcGRmLnNldEZvbnQoIkhlaXNlaUtha3VHby1XNSIsIDkuMykKICAgIHBkZi5kcmF3U3RyaW5nKDQyLCAyMDMsICLlpKfkurrjga7mlrnjgbgiKQogICAgcGRmLnNldEZvbnQoIkhlaXNlaUtha3VHby1XNSIsIDguNikKICAgIHBkZi5kcmF3U3RyaW5nKDQyLCAxODUsICLmlbDlrZfjgpLlo7Djgavlh7rjgZfjgabjgZ/jganjgorjgIHlv4XopoHjgarjgonmjIfjgafpgZPjgpLnorroqo3jgZfjgabjgYvjgonpiZvnrYbjgafpgLLjgb/jgb7jgZfjgofjgYbjgIIiKQogICAgcGRmLnNldEZvbnQoIkhlaXNlaUtha3VHby1XNSIsIDguMykKICAgIHBkZi5kcmF3U3RyaW5nKDQyLCAxNjYsIExFR0FMKQoKICAgIHBkZi5zZXRTdHJva2VDb2xvclJHQigwLjc1LCAwLjc4LCAwLjc1KQogICAgcGRmLnNldExpbmVXaWR0aCgwLjYpCiAgICBwZGYubGluZSg0MiwgNzEsIHBhZ2Vfd2lkdGggLSA0MiwgNzEpCiAgICBwZGYuc2V0Rm9udCgiSGVpc2VpS2FrdUdvLVc1IiwgOCkKICAgIHBkZi5zZXRGaWxsQ29sb3JSR0IoMC4yNCwgMC4yOSwgMC4yNikKICAgIHBkZi5kcmF3Q2VudHJlZFN0cmluZyhwYWdlX3dpZHRoIC8gMiwgNTQsIGYi5pWw5a2X44Gu44KB44GE44KN44CA44CAe3BhZ2VfaW5kZXggKyAxfSAvIDEwIikKICAgIHBkZi5zaG93UGFnZSgpCiAgICByZXR1cm4gd2FsbHMsIHJvdXRlLCBzdGFydCwgZ29hbCwgbWFya2VkCgoKZGVmIGNyZWF0ZV9zdmdfdGh1bWIoKToKICAgIHdhbGxzLCBwYXRoLCBzdGFydCwgZ29hbCA9IG1ha2VfbWF6ZSgxMjg1MCkKICAgIHNjYWxlID0gMTYuMAogICAgeDAgPSAxMjAuMAogICAgeTAgPSA0MC4wCiAgICB3aWR0aCwgaGVpZ2h0ID0gQ09MUyAqIHNjYWxlLCBST1dTICogc2NhbGUKICAgIGxpbmVzID0gW10KICAgIGZvciAoeCwgeSksIHNpZGVzIGluIHdhbGxzLml0ZW1zKCk6CiAgICAgICAgeDEsIHgyID0geDAgKyB4ICogc2NhbGUsIHgwICsgKHggKyAxKSAqIHNjYWxlCiAgICAgICAgeTEsIHkyID0geTAgKyB5ICogc2NhbGUsIHkwICsgKHkgKyAxKSAqIHNjYWxlCiAgICAgICAgaWYgc2lkZXNbIk4iXTogbGluZXMuYXBwZW5kKGYnPHBhdGggZD0iTXt4MX0se3kxfWh7c2NhbGV9Ii8+JykKICAgICAgICBpZiBzaWRlc1siRSJdOiBsaW5lcy5hcHBlbmQoZic8cGF0aCBkPSJNe3gyfSx7eTF9dntzY2FsZX0iLz4nKQogICAgICAgIGlmIHNpZGVzWyJTIl06IGxpbmVzLmFwcGVuZChmJzxwYXRoIGQ9Ik17eDF9LHt5Mn1oe3NjYWxlfSIvPicpCiAgICAgICAgaWYgc2lkZXNbIlciXTogbGluZXMuYXBwZW5kKGYnPHBhdGggZD0iTXt4MX0se3kxfXZ7c2NhbGV9Ii8+JykKICAgIG1hcmtlcnMgPSBbXQogICAgY291bnQgPSAxMAogICAgZm9yIHZhbHVlIGluIHJhbmdlKDEsIGNvdW50ICsgMSk6CiAgICAgICAgeCwgeSA9IHBhdGhbcm91bmQodmFsdWUgKiAobGVuKHBhdGgpIC0gMSkgLyAoY291bnQgKyAxKSldCiAgICAgICAgY3gsIGN5ID0geDAgKyAoeCArIC41KSAqIHNjYWxlLCB5MCArICh5ICsgLjUpICogc2NhbGUKICAgICAgICBtYXJrZXJzLmFwcGVuZChmJzxjaXJjbGUgY3g9IntjeH0iIGN5PSJ7Y3l9IiByPSI1LjEiIGZpbGw9IndoaXRlIiBzdHJva2U9IiMxNzIzMWQiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IntjeH0iIHk9IntjeSsyLjR9IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjYuMyI+e3ZhbHVlfTwvdGV4dD4nKQogICAgc291cmNlID0gZicnJzxzdmcgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB3aWR0aD0iNDgwIiBoZWlnaHQ9IjMxMCIgdmlld0JveD0iMCAwIDQ4MCAzMTAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbGxlZGJ5PSJ0aXRsZSBkZXNjIj4KPHRpdGxlIGlkPSJ0aXRsZSI+5pWw5a2X44Gu44KB44GE44KNPC90aXRsZT48ZGVzYyBpZD0iZGVzYyI+5pWw5a2X44KS6aCG55Wq44Gr44Gf44Gp44KLMTDjg5rjg7zjgrjjga7ov7fot6/mlZnmnZA8L2Rlc2M+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI0NzgiIGhlaWdodD0iMzA4IiByeD0iMjIiIGZpbGw9IiNmZmYiIHN0cm9rZT0iI2U3ZTRkYSIvPgo8dGV4dCB4PSIyNCIgeT0iMzEiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iNzAwIiBmb250LXNpemU9IjE4IiBmaWxsPSIjMjQ0ZDQzIj7mlbDlrZfjga7jgoHjgYTjgo08L3RleHQ+Cjx0ZXh0IHg9IjI0IiB5PSI0OSIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiM1MzYyNWIiPjHjgYvjgonpoIbnlarjgavjgZ/jganjgaPjgabjgIHjgrTjg7zjg6vjgpLjgoHjgZbjgZ3jgYY8L3RleHQ+CjxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE3MjMxZCIgc3Ryb2tlLXdpZHRoPSIxLjM1IiBzdHJva2UtbGluZWNhcD0icm91bmQiPnsnJy5qb2luKGxpbmVzKX08L2c+CjxnIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMTExIj57Jycuam9pbihtYXJrZXJzKX08L2c+Cjx0ZXh0IHg9Int4MCsoc3RhcnRbMF0rLjUpKnNjYWxlfSIgeT0ie3kwLTh9IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSI3IiBmaWxsPSIjMTExIj7jgrnjgr/jg7zjg4g8L3RleHQ+Cjx0ZXh0IHg9Int4MCsoZ29hbFswXSsuNSkqc2NhbGV9IiB5PSJ7eTAraGVpZ2h0KzEyfSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNyIgZmlsbD0iIzExMSI+44K044O844OrPC90ZXh0Pgo8dGV4dCB4PSIyNCIgeT0iMjg1IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzUzNjI1YiI+5bm06ZW344Cc5bCPMeOAgOODu+OAgEE057im44CA44O744CA5YWoMTDjg5rjg7zjgrg8L3RleHQ+PC9zdmc+JycnCiAgICAjIEV2ZXJ5IGRyYXdpbmcgY29vcmRpbmF0ZSBpcyBpbnNpZGUgdGhlIGZpeGVkIHZpZXdCb3gsIHdpdGggc2FmZSB3aGl0ZXNwYWNlLgogICAgYXNzZXJ0IHgwICsgd2lkdGggPCA0ODAgYW5kIHkwICsgaGVpZ2h0ICsgMTUgPCAzMTAKICAgIFRIVU1CLndyaXRlX3RleHQoc291cmNlLCBlbmNvZGluZz0idXRmLTgiKQoKCmRlZiBtYWluKCk6CiAgICBQUkVWSUVXUy5ta2RpcihwYXJlbnRzPVRydWUsIGV4aXN0X29rPVRydWUpCiAgICBwZGZtZXRyaWNzLnJlZ2lzdGVyRm9udChVbmljb2RlQ0lERm9udCgiSGVpc2VpS2FrdUdvLVc1IikpCiAgICBwZGYgPSBjYW52YXMuQ2FudmFzKHN0cihQREYpLCBwYWdlc2l6ZT1BNCwgcGFnZUNvbXByZXNzaW9uPTEpCiAgICBwZGYuc2V0VGl0bGUoIuaVsOWtl+OBruOCgeOBhOOCjSAtIOOBvuOBquOBs+OBruOBn+OBrSIpCiAgICBwZGYuc2V0QXV0aG9yKCLjgb7jgarjgbPjga7jgZ/jga0iKQogICAgZm9yIGluZGV4LCBjb3VudCBpbiBlbnVtZXJhdGUoUEFHRV9OVU1CRVJTKToKICAgICAgICBkcmF3X3BhZ2UocGRmLCBpbmRleCwgY291bnQpCiAgICBwZGYuc2F2ZSgpCiAgICBjcmVhdGVfc3ZnX3RodW1iKCkKICAgIHN1YnByb2Nlc3MucnVuKFsicGRmdG9wcG0iLCAiLXBuZyIsICItciIsICIxMTIiLCBzdHIoUERGKSwKICAgICAgICAgICAgICAgICAgICBzdHIoUFJFVklFV1MgLyAibnVtYmVyLW1hemUtcGFnZSIpXSwgY2hlY2s9VHJ1ZSkKICAgIGZvciBpbmRleCBpbiByYW5nZSgxMCk6CiAgICAgICAgZ2VuZXJhdGVkID0gUFJFVklFV1MgLyBmIm51bWJlci1tYXplLXBhZ2Ute2luZGV4ICsgMTowMmR9LnBuZyIKICAgICAgICBleHBlY3RlZCA9IFBSRVZJRVdTIC8gZiJudW1iZXItbWF6ZS1wYWdlLXtpbmRleCArIDF9LnBuZyIKICAgICAgICBnZW5lcmF0ZWQucmVwbGFjZShleHBlY3RlZCkKICAgICAgICBhc3NlcnQgZXhwZWN0ZWQuZXhpc3RzKCkgYW5kIGV4cGVjdGVkLnN0YXQoKS5zdF9zaXplID4gMzAwMDAKICAgIHByaW50KGYiY3JlYXRlZCB7UERGfSwgMTAgcHJldmlld3MsIHtUSFVNQn0iKQoKCmlmIF9fbmFtZV9fID09ICJfX21haW5fXyI6CiAgICBtYWluKCkK
+#!/usr/bin/env python3
+"""Build the 10-page numbered maze worksheet, previews, and SVG thumbnail."""
+from collections import deque
+from pathlib import Path
+import random
+import subprocess
+
+from reportlab.lib.pagesizes import A4
+from reportlab.pdfbase import pdfmetrics
+from reportlab.pdfbase.cidfonts import UnicodeCIDFont
+from reportlab.pdfgen import canvas
+
+ROOT = Path(__file__).resolve().parents[1]
+PDF = ROOT / "assets/pdfs/number-maze.pdf"
+PREVIEWS = ROOT / "assets/previews"
+THUMB = ROOT / "assets/thumbs/number-maze.svg"
+COLS, ROWS = 15, 13
+PAGE_NUMBERS = [5, 7, 10, 10, 10, 12, 14, 16, 18, 20]
+LEGAL = "大人の方へ：家庭内での学習にご利用ください。再配布・転載・販売は禁止です。"
+
+
+def make_maze(seed):
+    rng = random.Random(seed)
+    walls = {(x, y): {"N": True, "E": True, "S": True, "W": True}
+             for y in range(ROWS) for x in range(COLS)}
+    seen = {(0, 0)}
+    stack = [(0, 0)]
+    directions = [(0, -1, "N", "S"), (1, 0, "E", "W"),
+                  (0, 1, "S", "N"), (-1, 0, "W", "E")]
+    while stack:
+        x, y = stack[-1]
+        choices = [(x + dx, y + dy, a, b) for dx, dy, a, b in directions
+                    if 0 <= x + dx < COLS and 0 <= y + dy < ROWS
+                    and (x + dx, y + dy) not in seen]
+        if not choices:
+            stack.pop()
+            continue
+        nx, ny, side, opposite = rng.choice(choices)
+        walls[(x, y)][side] = False
+        walls[(nx, ny)][opposite] = False
+        seen.add((nx, ny))
+        stack.append((nx, ny))
+
+    # Select perimeter openings whose unique tree path is long enough for all 20 digits.
+    top = [(x, 0) for x in range(COLS)]
+    bottom = [(x, ROWS - 1) for x in range(COLS)]
+
+    def route(start, end):
+        previous = {start: None}
+        queue = deque([start])
+        while queue:
+            cell = queue.popleft()
+            if cell == end:
+                break
+            x, y = cell
+            for dx, dy, side, _ in directions:
+                other = (x + dx, y + dy)
+                if (0 <= other[0] < COLS and 0 <= other[1] < ROWS
+                        and not walls[cell][side] and other not in previous):
+                    previous[other] = cell
+                    queue.append(other)
+        out = []
+        cell = end
+        while cell is not None:
+            out.append(cell)
+            cell = previous[cell]
+        return list(reversed(out))
+
+    choices = [(route(a, b), a, b) for a in top for b in bottom]
+    path, start, goal = max(choices, key=lambda item: len(item[0]))
+    assert len(path) >= 42, len(path)
+    # Add the two outside openings. Interior passages already form a spanning tree,
+    # so the start-to-goal route has exactly one solution.
+    walls[start]["N"] = False
+    walls[goal]["S"] = False
+    return walls, path, start, goal
+
+
+def draw_page(pdf, page_index, number_count):
+    walls, route, start, goal = make_maze(12850 + page_index * 97)
+    page_width, page_height = A4
+    cell = 27.0
+    maze_width, maze_height = COLS * cell, ROWS * cell
+    left = (page_width - maze_width) / 2
+    bottom = 252
+    top = bottom + maze_height
+    right = left + maze_width
+
+    pdf.setFillColorRGB(0.16, 0.28, 0.23)
+    pdf.setFont("HeiseiKakuGo-W5", 9)
+    pdf.drawString(42, 800, "まなびのたね　｜　おうちプリント")
+    pdf.setStrokeColorRGB(0.72, 0.78, 0.73)
+    pdf.setLineWidth(0.7)
+    pdf.line(42, 789, page_width - 42, 789)
+
+    pdf.setFillColorRGB(0.08, 0.14, 0.11)
+    pdf.setFont("HeiseiKakuGo-W5", 22)
+    pdf.drawString(42, 758, "数字のめいろ")
+    pdf.setFont("HeiseiKakuGo-W5", 10)
+    pdf.drawString(42, 738, "数字を順番にたどりながら、スタートからゴールへ進む10ページの迷路です。")
+
+    pdf.setFillColorRGB(0.95, 0.96, 0.94)
+    pdf.setStrokeColorRGB(0.68, 0.73, 0.69)
+    pdf.roundRect(42, 686, page_width - 84, 39, 8, fill=1, stroke=1)
+    pdf.setFillColorRGB(0.12, 0.17, 0.14)
+    pdf.setFont("HeiseiKakuGo-W5", 8.4)
+    pdf.drawString(53, 709, "対象年齢：年長〜小1　　用紙：A4縦・白黒印刷対応")
+    pdf.drawString(53, 695, "カテゴリ：数字　　難易度：やさしい〜ふつう　　所要時間：約15分（全10ページ）　　道具：えんぴつ")
+    pdf.setFont("HeiseiKakuGo-W5", 9)
+    pdf.drawRightString(page_width - 48, 670, "なまえ：________________________")
+
+    pdf.setFillColorRGB(0.05, 0.09, 0.07)
+    pdf.setFont("HeiseiKakuGo-W5", 13)
+    pdf.drawCentredString(page_width / 2, 647, "すうじをじゅんばんにつないで、ゴールをめざそう")
+    pdf.setFont("HeiseiKakuGo-W5", 9)
+    pdf.drawCentredString(page_width / 2, 631, f"{number_count}までのすうじを 1からじゅんばんにたどろう。")
+
+    # Draw all cell walls. Number circles are centered in cells, well clear of walls.
+    pdf.setStrokeColorRGB(0.05, 0.07, 0.06)
+    pdf.setLineWidth(1.65)
+    for (x, y), sides in walls.items():
+        x0, x1 = left + x * cell, left + (x + 1) * cell
+        y1, y0 = top - y * cell, top - (y + 1) * cell
+        if sides["N"]: pdf.line(x0, y1, x1, y1)
+        if sides["E"]: pdf.line(x1, y0, x1, y1)
+        if sides["S"]: pdf.line(x0, y0, x1, y0)
+        if sides["W"]: pdf.line(x0, y0, x0, y1)
+
+    sx, sy = left + (start[0] + 0.5) * cell, top - (start[1] + 0.5) * cell
+    gx, gy = left + (goal[0] + 0.5) * cell, top - (goal[1] + 0.5) * cell
+    pdf.setFont("HeiseiKakuGo-W5", 9)
+    pdf.drawCentredString(sx, top + 5, "スタート")
+    pdf.drawCentredString(gx, bottom - 17, "ゴール")
+
+    # Exactly one copy of each number is placed on the unique start-goal route.
+    marked = []
+    for value in range(1, number_count + 1):
+        index = round(value * (len(route) - 1) / (number_count + 1))
+        cell_pos = route[index]
+        marked.append(cell_pos)
+        x, y = cell_pos
+        cx, cy = left + (x + 0.5) * cell, top - (y + 0.5) * cell
+        pdf.setFillColorRGB(1, 1, 1)
+        pdf.setStrokeColorRGB(0.05, 0.07, 0.06)
+        pdf.setLineWidth(1.2)
+        pdf.circle(cx, cy, 9.2, fill=1, stroke=1)
+        pdf.setFillColorRGB(0.02, 0.04, 0.03)
+        pdf.setFont("Helvetica-Bold", 10 if value < 10 else 8.3)
+        pdf.drawCentredString(cx, cy - 3.5, str(value))
+
+    assert len(marked) == len(set(marked))
+    assert [route.index(point) for point in marked] == sorted(route.index(point) for point in marked)
+    assert len(route) == len(set(route))
+
+    pdf.setFillColorRGB(0.05, 0.07, 0.06)
+    pdf.setFont("HeiseiKakuGo-W5", 9.3)
+    pdf.drawString(42, 203, "大人の方へ")
+    pdf.setFont("HeiseiKakuGo-W5", 8.6)
+    pdf.drawString(42, 185, "数字を声に出してたどり、必要なら指で道を確認してから鉛筆で進みましょう。")
+    pdf.setFont("HeiseiKakuGo-W5", 8.3)
+    pdf.drawString(42, 166, LEGAL)
+
+    pdf.setStrokeColorRGB(0.75, 0.78, 0.75)
+    pdf.setLineWidth(0.6)
+    pdf.line(42, 71, page_width - 42, 71)
+    pdf.setFont("HeiseiKakuGo-W5", 8)
+    pdf.setFillColorRGB(0.24, 0.29, 0.26)
+    pdf.drawCentredString(page_width / 2, 54, f"数字のめいろ　　{page_index + 1} / 10")
+    pdf.showPage()
+    return walls, route, start, goal, marked
+
+
+def create_svg_thumb():
+    walls, path, start, goal = make_maze(12850)
+    scale = 16.0
+    x0 = 120.0
+    y0 = 40.0
+    width, height = COLS * scale, ROWS * scale
+    lines = []
+    for (x, y), sides in walls.items():
+        x1, x2 = x0 + x * scale, x0 + (x + 1) * scale
+        y1, y2 = y0 + y * scale, y0 + (y + 1) * scale
+        if sides["N"]: lines.append(f'<path d="M{x1},{y1}h{scale}"/>')
+        if sides["E"]: lines.append(f'<path d="M{x2},{y1}v{scale}"/>')
+        if sides["S"]: lines.append(f'<path d="M{x1},{y2}h{scale}"/>')
+        if sides["W"]: lines.append(f'<path d="M{x1},{y1}v{scale}"/>')
+    markers = []
+    count = 10
+    for value in range(1, count + 1):
+        x, y = path[round(value * (len(path) - 1) / (count + 1))]
+        cx, cy = x0 + (x + .5) * scale, y0 + (y + .5) * scale
+        markers.append(f'<circle cx="{cx}" cy="{cy}" r="5.1" fill="white" stroke="#17231d" stroke-width="1"/><text x="{cx}" y="{cy+2.4}" text-anchor="middle" font-size="6.3">{value}</text>')
+    source = f'''<svg xmlns="http://www.w3.org/2000/svg" width="480" height="310" viewBox="0 0 480 310" role="img" aria-labelledby="title desc">
+<title id="title">数字のめいろ</title><desc id="desc">数字を順番にたどる10ページの迷路教材</desc>
+<rect x="1" y="1" width="478" height="308" rx="22" fill="#fff" stroke="#e7e4da"/>
+<text x="24" y="31" font-family="sans-serif" font-weight="700" font-size="18" fill="#244d43">数字のめいろ</text>
+<text x="24" y="49" font-family="sans-serif" font-size="10" fill="#53625b">1から順番にたどって、ゴールをめざそう</text>
+<g fill="none" stroke="#17231d" stroke-width="1.35" stroke-linecap="round">{''.join(lines)}</g>
+<g font-family="sans-serif" font-weight="700" fill="#111">{''.join(markers)}</g>
+<text x="{x0+(start[0]+.5)*scale}" y="{y0-8}" text-anchor="middle" font-family="sans-serif" font-size="7" fill="#111">スタート</text>
+<text x="{x0+(goal[0]+.5)*scale}" y="{y0+height+12}" text-anchor="middle" font-family="sans-serif" font-size="7" fill="#111">ゴール</text>
+<text x="24" y="285" font-family="sans-serif" font-size="10" fill="#53625b">年長〜小1　・　A4縦　・　全10ページ</text></svg>'''
+    # Every drawing coordinate is inside the fixed viewBox, with safe whitespace.
+    assert x0 + width < 480 and y0 + height + 15 < 310
+    THUMB.write_text(source, encoding="utf-8")
+
+
+def main():
+    PREVIEWS.mkdir(parents=True, exist_ok=True)
+    pdfmetrics.registerFont(UnicodeCIDFont("HeiseiKakuGo-W5"))
+    pdf = canvas.Canvas(str(PDF), pagesize=A4, pageCompression=1)
+    pdf.setTitle("数字のめいろ - まなびのたね")
+    pdf.setAuthor("まなびのたね")
+    for index, count in enumerate(PAGE_NUMBERS):
+        draw_page(pdf, index, count)
+    pdf.save()
+    create_svg_thumb()
+    subprocess.run(["pdftoppm", "-png", "-r", "112", str(PDF),
+                    str(PREVIEWS / "number-maze-page")], check=True)
+    for index in range(10):
+        generated = PREVIEWS / f"number-maze-page-{index + 1:02d}.png"
+        expected = PREVIEWS / f"number-maze-page-{index + 1}.png"
+        generated.replace(expected)
+        assert expected.exists() and expected.stat().st_size > 30000
+    print(f"created {PDF}, 10 previews, {THUMB}")
+
+
+if __name__ == "__main__":
+    main()
