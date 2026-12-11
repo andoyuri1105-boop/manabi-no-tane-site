@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" role="img" aria-labelledby="title desc">
+  <title id="title">10のまとまり</title>
+  <desc id="desc">10マスと数の組み合わせを使って、10になる数を考えるプリント</desc>
+  <rect x="18" y="18" width="964" height="604" rx="34" fill="#fff" stroke="#b8c1ba" stroke-width="4"/>
+  <text x="500" y="112" text-anchor="middle" font-family="sans-serif" font-size="58" font-weight="700" fill="#273b37">10のまとまり</text>
+  <text x="500" y="164" text-anchor="middle" font-family="sans-serif" font-size="30" fill="#52645e">あといくつで 10？</text>
+  <g fill="#fff" stroke="#44544d" stroke-width="4">
+    <rect x="160" y="220" width="122" height="84" rx="8"/><rect x="296" y="220" width="122" height="84" rx="8"/><rect x="432" y="220" width="122" height="84" rx="8"/><rect x="568" y="220" width="122" height="84" rx="8"/><rect x="704" y="220" width="122" height="84" rx="8"/>
+    <rect x="160" y="318" width="122" height="84" rx="8"/><rect x="296" y="318" width="122" height="84" rx="8"/><rect x="432" y="318" width="122" height="84" rx="8"/><rect x="568" y="318" width="122" height="84" rx="8"/><rect x="704" y="318" width="122" height="84" rx="8"/>
+  </g>
+  <g fill="#333"><circle cx="221" cy="262" r="20"/><circle cx="357" cy="262" r="20"/><circle cx="493" cy="262" r="20"/><circle cx="629" cy="262" r="20"/></g>
+  <text x="500" y="484" text-anchor="middle" font-family="sans-serif" font-size="42" font-weight="700" fill="#273b37">4 + □ = 10</text>
+  <text x="500" y="548" text-anchor="middle" font-family="sans-serif" font-size="27" fill="#687772">10ページ ・ 年長〜小学校1年生</text>
+</svg>
