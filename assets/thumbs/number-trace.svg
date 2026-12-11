@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 400" role="img" aria-labelledby="title desc">
+<title id="title">数字を なぞろうのサムネイル</title>
+<desc id="desc">数字の見本、なぞり書き、自分で書く欄があるA4縦プリント</desc>
+<rect width="620" height="400" rx="18" fill="#edf5ef"/>
+<rect x="202" y="12" width="216" height="376" rx="10" fill="#fff" stroke="#789889" stroke-width="3"/>
+<line x1="217" y1="42" x2="403" y2="42" stroke="#c8d8ce" stroke-width="2"/>
+<text x="310" y="68" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#42594f">数字を なぞろう</text>
+<text x="310" y="91" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#2f7866">すうじ 0</text>
+<text x="310" y="115" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#bd644c">みほんをみよう</text>
+<rect x="268" y="122" width="84" height="60" fill="#fff" stroke="#68736d" stroke-dasharray="2 3"/>
+<path d="M310 122v60M268 152h84" stroke="#68736d" stroke-width="1" stroke-dasharray="2 3"/>
+<text x="310" y="169" text-anchor="middle" font-family="sans-serif" font-size="39" fill="#273b37">0</text>
+<text x="310" y="204" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#bd644c">うすいもじをなぞろう</text>
+<rect x="268" y="211" width="84" height="60" fill="#fff" stroke="#68736d" stroke-dasharray="2 3"/>
+<path d="M310 211v60M268 241h84" stroke="#68736d" stroke-width="1" stroke-dasharray="2 3"/>
+<text x="310" y="258" text-anchor="middle" font-family="sans-serif" font-size="39" fill="#9b9b9b">0</text>
+<text x="310" y="293" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#bd644c">じぶんでかこう</text>
+<rect x="268" y="301" width="84" height="60" fill="#fff" stroke="#68736d" stroke-dasharray="2 3"/>
+<path d="M310 301v60M268 331h84" stroke="#68736d" stroke-width="1" stroke-dasharray="2 3"/>
+<text x="310" y="379" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#586d62">1 / 10</text>
+</svg>
