@@ -1,4 +1,6 @@
 from pathlib import Path
+from tempfile import TemporaryDirectory
+from PIL import Image
 from reportlab.lib.pagesizes import A4
 from reportlab.lib.utils import ImageReader
 from reportlab.pdfbase import pdfmetrics
@@ -19,7 +21,8 @@ c = canvas.Canvas(str(OUT), pagesize=A4, pageCompression=1)
 c.setTitle('はたらくくるまのぬりえ')
 c.setAuthor('まなびのたね')
 
-for number, (label, image_path) in enumerate(SHEETS, start=1):
+with TemporaryDirectory() as work:
+  for number, (label, image_path) in enumerate(SHEETS, start=1):
     if not image_path.is_file():
         raise FileNotFoundError(image_path)
     c.setFillColorRGB(0.14, 0.29, 0.25)
@@ -38,7 +41,9 @@ for number, (label, image_path) in enumerate(SHEETS, start=1):
     c.setFillColorRGB(0, 0, 0)
 
     max_w, max_h = W - 68, H - 180
-    image = ImageReader(str(image_path))
+    compact_image = Path(work) / f'{number}.png'
+    Image.open(image_path).convert('L').point(lambda value: 0 if value < 220 else 255, mode='1').save(compact_image, optimize=True)
+    image = ImageReader(str(compact_image))
     iw, ih = image.getSize()
     scale = min(max_w / iw, max_h / ih)
     dw, dh = iw * scale, ih * scale
@@ -53,5 +58,5 @@ for number, (label, image_path) in enumerate(SHEETS, start=1):
     c.drawRightString(W - 34, 37, f'{number} / {len(SHEETS)}')
     c.showPage()
 
-c.save()
+  c.save()
 print(OUT)
