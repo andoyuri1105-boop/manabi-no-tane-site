@@ -38,3 +38,13 @@ The following original line art was generated for this project with OpenAI image
 | はっぱの小道めいろ | p.1の葉の飾り | `scripts/repair-audit-worksheets.py` と `assets/illustrations/leaf.png` |
 
 既存の犬・牛・馬・椅子・泡・キツネ・オニ・ハト・オウム・オムレツ・枕・クッキー・雪だるま・除雪車・ピクニック場面・春夏ぬりえ・乗り物カードの承認済み素材は差し替えていません。第三者素材のクレジットはありません。
+
+## 2026-12-12 はたらくくるま特集
+
+バス、消防車、ごみ収集車の塗り絵は、ユーザーが2026-12-09にChatGPT ImageGenで作成した画像を使用しています。今回の特集用PDFは原画像の比率を保ち、A4縦のページ中央へ余白を確保して配置しました。外部素材・第三者素材は使っていません。ChatGPTの個人向け利用規約では、適用法令の範囲でユーザーがOutputを所有すると定めています（2026-01-01発効）：https://openai.com/policies/terms-of-use/ 。
+
+| 素材 | 用途 | ファイル |
+|---|---|---|
+| やさしいまちのバスぬりえ | 特集ぬりえ1ページ目 | `assets/illustrations/working-vehicles/bus-coloring.png` |
+| かわいい消防車のぬりえ | 特集ぬりえ2ページ目 | `assets/illustrations/working-vehicles/fire-engine-coloring.png` |
+| にこにこごみ収集車のぬりえ | 特集ぬりえ3ページ目 | `assets/illustrations/working-vehicles/garbage-truck-coloring.png` |
